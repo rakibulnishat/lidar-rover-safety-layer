@@ -1,0 +1,41 @@
+{
+ "checks": {
+  "frozen_runs_identical_to_steps_4_5": [
+   true,
+   144
+  ],
+  "learning_run_identical_to_step5": true,
+  "front_beams_60": 25,
+  "reward_differs_only_by_0.1_per_takeover_step": true
+ },
+ "stop_turn": {
+  "rule": "highest mean success over 6 families on validation layouts 5200-5239, policies 0 and 1; tie: fewer crashes",
+  "half_angle": 30,
+  "mean_success_pct": {
+   "30": 57.92,
+   "60": 54.37,
+   "90": 38.54
+  },
+  "mean_crash_pct": {
+   "30": 36.46,
+   "60": 10.62,
+   "90": 10.21
+  }
+ },
+ "run_checks": {
+  "ok_base_runs": true,
+  "ok_sens_runs": true,
+  "ok_rest_runs": true,
+  "ok_learning_runs_and_order": true,
+  "ok_no_duplicates": true,
+  "ok_no_takeover_without_layer": true,
+  "ok_weights": true,
+  "weight_change_l2_range": [
+   5.1387,
+   8.4875
+  ],
+  "ok_outcomes": true,
+  "n_frozen_runs": 96000,
+  "n_learning_runs": 40000
+ }
+}

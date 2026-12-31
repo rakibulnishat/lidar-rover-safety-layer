@@ -1,0 +1,63 @@
+hypothesis,comparison,outcome,group,mean_a,mean_b,mean_diff,statistic,p,n_nonzero,median_diff,rank_biserial,ci90_low,ci90_high,p_tost,p_holm,significant_0.05,p_tost_holm,equivalent_within_5_points
+H15,planner layer - stop-and-turn (narrow view),success,clutter,79.6,78.55,1.05,22.0,0.625,10,1.75,0.2,-3.465998129138277,5.5659981291382765,0.07165871081718053,1.0,False,0.28663484326872213,False
+H15,planner layer - stop-and-turn (narrow view),success,corridor,34.3,21.6,12.7,3.0,0.01953125,9,15.25,0.8666666666666667,5.83132804283415,19.568671957165847,0.9649763777915127,0.1171875,False,1.0,False
+H15,planner layer - stop-and-turn (narrow view),success,deadend,72.5,61.55,10.95,2.0,0.005859375,10,12.5,0.9272727272727272,6.566150887173992,15.333849112826005,0.9827324597244081,0.041015625,True,1.0,False
+H15,planner layer - stop-and-turn (narrow view),success,moving,48.45,48.35,0.1,20.5,0.85546875,9,0.25,0.08888888888888889,-0.6204027579672555,0.8204027579672555,2.776665767709626e-07,1.0,False,1.6659994606257756e-06,True
+H15,planner layer - stop-and-turn (narrow view),success,slip,82.35,80.5,1.85,4.0,0.0234375,9,2.25,0.8222222222222222,0.5606526537391932,3.139347346260807,0.0007678996146280509,0.1171875,False,0.0038394980731402545,True
+H15,planner layer - stop-and-turn (narrow view),success,low,86.85,76.4,10.45,0.0,0.001953125,10,10.75,1.0,9.37026000084182,11.529739999158178,0.9999965980895091,0.0234375,True,1.0,False
+H15,planner layer - stop-and-turn (narrow view),collision,clutter,5.25,20.5,-15.25,0.0,0.001953125,10,-16.0,-1.0,,,,0.0234375,True,,
+H15,planner layer - stop-and-turn (narrow view),collision,corridor,1.85,65.7,-63.85,0.0,0.001953125,10,-65.25,-1.0,,,,0.0234375,True,,
+H15,planner layer - stop-and-turn (narrow view),collision,deadend,1.05,31.45,-30.4,0.0,0.001953125,10,-34.25,-1.0,,,,0.0234375,True,,
+H15,planner layer - stop-and-turn (narrow view),collision,moving,51.15,51.65,-0.5,9.0,0.21875,8,-0.5,-0.5,,,,0.875,False,,
+H15,planner layer - stop-and-turn (narrow view),collision,slip,10.2,10.2,1.7763568394002506e-16,22.5,0.65625,10,-1.0,-0.18181818181818182,,,,1.0,False,,
+H15,planner layer - stop-and-turn (narrow view),collision,low,2.95,22.95,-20.0,0.0,0.001953125,10,-20.0,-1.0,,,,0.0234375,True,,
+H15b,planner layer - stop-and-turn (wide view),success,clutter,79.6,55.3,24.3,0.0,0.001953125,10,23.75,1.0,21.31841177672813,27.28158822327187,0.9999995763386591,0.0234375,True,1.0,False
+H15b,planner layer - stop-and-turn (wide view),success,corridor,34.3,20.4,13.9,1.0,0.00390625,10,19.0,0.9636363636363636,8.80634973576759,18.99365026423241,0.9946099202525819,0.03125,True,1.0,False
+H15b,planner layer - stop-and-turn (wide view),success,deadend,72.5,77.25,-4.75,6.5,0.1171875,8,-3.0,-0.6388888888888888,-9.114216335472529,-0.38578366452747126,0.4593361977751217,0.46875,False,1.0,False
+H15b,planner layer - stop-and-turn (wide view),success,moving,48.45,49.0,-0.55,23.0,0.66796875,10,0.0,-0.16363636363636364,-2.0307422878665236,0.9307422878665232,0.0001879024494013217,0.66796875,False,0.0011274146964079302,True
+H15b,planner layer - stop-and-turn (wide view),success,slip,82.35,39.25,43.1,0.0,0.001953125,10,42.75,1.0,41.35132171291484,44.848678287085164,0.9999999999903794,0.0234375,True,1.0,False
+H15b,planner layer - stop-and-turn (wide view),success,low,86.85,81.4,5.45,0.0,0.001953125,10,5.0,1.0,3.8834896665093903,7.01651033349061,0.6943941629420477,0.0234375,True,1.0,False
+H15b,planner layer - stop-and-turn (wide view),collision,clutter,5.25,4.1,1.1500000000000001,9.5,0.068359375,10,1.5,0.6545454545454545,,,,0.341796875,False,,
+H15b,planner layer - stop-and-turn (wide view),collision,corridor,1.85,7.8,-5.95,1.0,0.00390625,10,-4.0,-0.9636363636363636,,,,0.03125,True,,
+H15b,planner layer - stop-and-turn (wide view),collision,deadend,1.05,2.8,-1.75,12.0,0.12890625,10,-1.5,-0.5636363636363636,,,,0.46875,False,,
+H15b,planner layer - stop-and-turn (wide view),collision,moving,51.15,50.2,0.95,13.5,0.3203125,9,0.25,0.4,,,,0.640625,False,,
+H15b,planner layer - stop-and-turn (wide view),collision,slip,10.2,1.0,9.2,0.0,0.001953125,10,8.75,1.0,,,,0.0234375,True,,
+H15b,planner layer - stop-and-turn (wide view),collision,low,2.95,1.95,1.0,1.5,0.0234375,8,1.0,0.9166666666666666,,,,0.140625,False,,
+H9r,frozen + layer - frozen,success,clutter,79.6,62.3,17.3,0.0,0.001953125,10,16.75,1.0,,,,0.0234375,True,,
+H9r,frozen + layer - frozen,success,corridor,34.3,7.55,26.75,0.0,0.001953125,10,27.75,1.0,,,,0.0234375,True,,
+H9r,frozen + layer - frozen,success,deadend,72.5,33.85,38.65,0.0,0.001953125,10,40.25,1.0,,,,0.0234375,True,,
+H9r,frozen + layer - frozen,success,moving,48.45,44.85,3.6,3.0,0.009765625,10,3.5,0.8909090909090909,,,,0.0234375,True,,
+H9r,frozen + layer - frozen,success,slip,82.35,79.55,2.8,4.5,0.03125,9,3.0,0.8,,,,0.03125,True,,
+H9r,frozen + layer - frozen,success,low,86.85,45.3,41.55,0.0,0.001953125,10,40.75,1.0,,,,0.0234375,True,,
+H9r,frozen + layer - frozen,collision,clutter,5.25,37.35,-32.1,0.0,0.001953125,10,-30.75,-1.0,,,,0.0234375,True,,
+H9r,frozen + layer - frozen,collision,corridor,1.85,88.95,-87.1,0.0,0.001953125,10,-87.5,-1.0,,,,0.0234375,True,,
+H9r,frozen + layer - frozen,collision,deadend,1.05,64.55,-63.5,0.0,0.001953125,10,-66.0,-1.0,,,,0.0234375,True,,
+H9r,frozen + layer - frozen,collision,moving,51.15,55.15,-3.999999999999998,1.5,0.005859375,10,-3.75,-0.9454545454545454,,,,0.0234375,True,,
+H9r,frozen + layer - frozen,collision,slip,10.2,20.4,-10.2,0.0,0.001953125,10,-9.75,-1.0,,,,0.0234375,True,,
+H9r,frozen + layer - frozen,collision,low,2.95,54.7,-51.75,0.0,0.001953125,10,-51.75,-1.0,,,,0.0234375,True,,
+H14,learning without penalty - with penalty,success,corridor,33.9,36.18,-2.279999999999999,21.5,0.57421875,10,-1.4,-0.21818181818181817,-9.117115336110984,4.557115336110986,0.24219244166877277,1.0,False,0.4327857331180489,False
+H14,learning without penalty - with penalty,success,deadend,77.85999999999999,81.88,-4.019999999999998,4.5,0.015625,10,-5.1,-0.8363636363636363,-6.207787838708915,-1.8322121612910798,0.21639286655902445,0.0625,False,0.4327857331180489,False
+H14,learning without penalty - with penalty,collision,corridor,1.7600000000000002,1.58,0.18,15.0,0.40625,9,0.30000000000000004,0.3333333333333333,,,,1.0,False,,
+H14,learning without penalty - with penalty,collision,deadend,0.8400000000000001,0.8400000000000001,2.2204460492503132e-17,20.5,0.8203125,9,0.1,0.08888888888888889,,,,1.0,False,,
+H10r,"learning with penalty - frozen, both + layer",success,corridor,36.18,33.66,2.52,16.0,0.275390625,10,4.9,0.41818181818181815,-3.7465656669480825,8.786565666948082,0.24330307975816676,0.826171875,False,0.4866061595163335,False
+H10r,"learning with penalty - frozen, both + layer",success,deadend,81.88,72.92,8.959999999999997,0.0,0.001953125,10,8.3,1.0,4.6831555082348535,13.23684449176514,0.9380662117015285,0.0078125,True,0.9380662117015285,False
+H10r,"learning with penalty - frozen, both + layer",collision,corridor,1.58,1.48,0.10000000000000002,19.0,0.70703125,9,-0.3,0.15555555555555556,,,,1.0,False,,
+H10r,"learning with penalty - frozen, both + layer",collision,deadend,0.8400000000000001,0.82,0.019999999999999997,20.5,0.9140625,9,-0.1,0.08888888888888889,,,,1.0,False,,
+H10n,"learning without penalty - frozen, both + layer",success,corridor,33.9,33.66,0.24000000000000057,23.0,0.6953125,10,-1.4000000000000001,-0.16363636363636364,-4.038241058054903,4.518241058054904,0.03590960292152303,1.0,False,0.07181920584304606,False
+H10n,"learning without penalty - frozen, both + layer",success,deadend,77.85999999999999,72.92,4.9399999999999995,12.0,0.130859375,10,5.6,0.5636363636363636,0.3732794428656794,9.506720557134319,0.4906554114468569,0.5234375,False,0.4906554114468569,False
+H10n,"learning without penalty - frozen, both + layer",collision,corridor,1.7600000000000002,1.48,0.27999999999999997,26.0,0.8984375,10,-0.2,0.05454545454545454,,,,1.0,False,,
+H10n,"learning without penalty - frozen, both + layer",collision,deadend,0.8400000000000001,0.82,0.020000000000000028,15.0,0.75,8,0.0,-0.16666666666666666,,,,1.0,False,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",success,small,70.36666666666666,48.266666666666666,22.1,0.0,0.001953125,10,20.666667,1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",collision,small,12.000000000000002,50.699999999999996,-38.7,0.0,0.001953125,10,-38.166666500000005,-1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",success,large,56.1,36.53333333333333,19.56666666666667,0.0,0.001953125,10,19.666667,1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",collision,large,21.233333333333334,63.033333333333324,-41.8,0.0,0.001953125,10,-42.833333499999995,-1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",success,noisy,60.86666666666666,40.5,20.366666666666667,0.0,0.001953125,10,19.333333500000002,1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",collision,noisy,14.300000000000002,59.46666666666666,-45.16666666666667,0.0,0.001953125,10,-46.0,-1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",success,delay100,49.0,42.8,6.200000000000001,1.0,0.00390625,10,6.0,0.9636363636363636,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",collision,delay100,41.4,56.66666666666667,-15.26666666666667,0.0,0.001953125,10,-14.5,-1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",success,delay200,33.266666666666666,39.966666666666676,-6.7,0.0,0.001953125,10,-6.5,-1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",collision,delay200,63.43333333333332,59.733333333333334,3.7000000000000006,0.0,0.001953125,10,2.6666665,1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",success,heavy,64.43333333333332,42.733333333333334,21.7,0.0,0.001953125,10,19.666666499999998,1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",collision,heavy,13.766666666666666,56.4,-42.63333333333334,0.0,0.001953125,10,-42.0,-1.0,,,,0.02734375,True,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",success,weak,40.60000000000001,43.2,-2.5999999999999988,13.0,0.15234375,10,-2.0,-0.5272727272727272,,,,0.3046875,False,,
+H16,"frozen + layer - frozen, changed robot, mean of 6 families",collision,weak,55.06666666666666,55.7,-0.6333333333333335,20.0,0.4921875,10,-1.5,-0.2727272727272727,,,,0.4921875,False,,

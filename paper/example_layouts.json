@@ -1,0 +1,8 @@
+{
+ "clutter": 6014,
+ "corridor": 6003,
+ "deadend": 6002,
+ "moving": 6003,
+ "slip": 6003,
+ "low": 6000
+}

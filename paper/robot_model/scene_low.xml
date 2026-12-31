@@ -1,0 +1,31 @@
+<mujoco model="navsim_low_6000">
+  <option timestep="0.005" integrator="implicitfast"/>
+  <visual><global offwidth="1280" offheight="960" fovy="38"/><quality shadowsize="8192" offsamples="8"/>
+<headlight ambient=".42 .42 .42" diffuse=".28 .28 .28" specular="0 0 0"/><map znear="0.01" zfar="60" shadowclip="1.0"/></visual>
+<asset><texture name="sky" type="skybox" builtin="gradient" rgb1="1 1 1" rgb2="1 1 1" width="64" height="384"/></asset><worldbody><light directional="true" castshadow="true" pos="-2 -3 7" dir=".35 .45 -1" diffuse=".55 .55 .55" specular=".1 .1 .1"/>
+    <geom name="floor" type="plane" group="0" size="4.0 4.0 0.1" friction="1 0.005 0.0001" rgba=".85 .85 .8 1"/>
+    <site name="goal" type="cylinder" size="0.3 0.002" pos="2.4 -0.7296919493357439 0.002" rgba=".2 .8 .2 .4"/>
+    <geom name="arena_0" type="box" group="1" size="0.05 3.1 0.2" pos="3.05 0 0.2" rgba=".6 .6 .65 1"/><geom name="arena_1" type="box" group="1" size="0.05 3.1 0.2" pos="-3.05 0 0.2" rgba=".6 .6 .65 1"/><geom name="arena_2" type="box" group="1" size="3.1 0.05 0.2" pos="0 3.05 0.2" rgba=".6 .6 .65 1"/><geom name="arena_3" type="box" group="1" size="3.1 0.05 0.2" pos="0 -3.05 0.2" rgba=".6 .6 .65 1"/><geom name="obs_0" group="1" type="box" size="0.31640610236786937 0.1579489814435807 0.2" euler="0 0 150.75988560637836" pos="0.49523902311283985 1.2658592473247294 0.2" rgba=".8 .45 .3 1"/><geom name="obs_1" group="1" type="cylinder" size="0.19085302656645994 0.2" pos="-1.8180442689363967 2.5304246518135924 0.2" rgba=".8 .45 .3 1"/><geom name="obs_2" group="1" type="box" size="0.18070736577362068 0.22836241657400458 0.04" euler="0 0 82.12073951221522" pos="-0.6656433135747655 -1.627916610099668 0.04" rgba=".9 .75 .2 1"/><geom name="obs_3" group="1" type="cylinder" size="0.2849313140006977 0.04" pos="-0.7881934912635293 -1.223470211327326 0.04" rgba=".9 .75 .2 1"/><geom name="obs_4" group="1" type="cylinder" size="0.3361496077266078 0.2" pos="0.9384755024443265 0.15022340476394191 0.2" rgba=".8 .45 .3 1"/><geom name="obs_5" group="1" type="cylinder" size="0.160488801014423 0.2" pos="-1.4729850748882132 -1.7362653452641652 0.2" rgba=".8 .45 .3 1"/><geom name="obs_6" group="1" type="cylinder" size="0.2760901660406203 0.04" pos="-0.8812895395396005 -1.6676275149769324 0.04" rgba=".9 .75 .2 1"/><geom name="obs_7" group="1" type="box" size="0.17958202981959756 0.15278189379077448 0.04" euler="0 0 77.35865746569098" pos="-0.09849040269348963 0.8472597485620676 0.04" rgba=".9 .75 .2 1"/><geom name="obs_8" group="1" type="box" size="0.2824787009319709 0.25814348347520855 0.2" euler="0 0 155.12789652747605" pos="-0.3382586668210523 1.8041840591211091 0.2" rgba=".8 .45 .3 1"/><geom name="obs_9" group="1" type="cylinder" size="0.325433140129437 0.2" pos="-1.3749785303349666 1.6117914836502436 0.2" rgba=".8 .45 .3 1"/><geom name="obs_10" group="1" type="box" size="0.22604538122400208 0.24812862185532675 0.04" euler="0 0 29.114040793170947" pos="2.0112001760564064 -2.1627831890393505 0.04" rgba=".9 .75 .2 1"/><geom name="obs_11" group="1" type="cylinder" size="0.17268482878301328 0.2" pos="-0.28750999376616493 -1.400798090255841 0.2" rgba=".8 .45 .3 1"/><geom name="obs_12" group="1" type="box" size="0.20461098016170762 0.28369078047523727 0.04" euler="0 0 78.2587227758928" pos="2.6002230154012373 -2.1467314378589277 0.04" rgba=".9 .75 .2 1"/><geom name="obs_13" group="1" type="box" size="0.26737585172645806 0.24913345387515495 0.04" euler="0 0 29.313719449402804" pos="-0.8055975138159017 2.49872055083027 0.04" rgba=".9 .75 .2 1"/><geom name="obs_14" group="1" type="box" size="0.20221183130649026 0.17698926523101266 0.04" euler="0 0 134.20678708089716" pos="0.2168029752377203 2.4385829542475124 0.04" rgba=".9 .75 .2 1"/><geom name="obs_15" group="1" type="cylinder" size="0.24639470024381305 0.04" pos="1.2237672686114478 -0.7282565063272433 0.04" rgba=".9 .75 .2 1"/>
+    
+    
+    <body name="rover" pos="-2.4 -1.259573754302796 0.06" euler="0 0 21.923931530689625">
+      <freejoint name="root"/>
+      <geom name="chassis" type="box" group="2" size="0.15 0.1 0.04" mass="2.0" rgba=".2 .6 .3 1"/>
+      <geom name="caster" type="sphere" group="2" size="0.02" pos="0.12 0 -0.039999999999999994" friction="0 0 0" priority="1" condim="1" mass="0.05"/>
+      <geom name="lidar" type="cylinder" group="2" size="0.035 0.02" pos="0 0 0.06999999999999999" mass="0.15" rgba=".1 .1 .1 1"/>
+      <site name="lidar_site" pos="0 0 0.09"/>
+      <body name="wheel_l" pos="-0.05 0.12 -0.019999999999999997">
+        <joint name="wl" type="hinge" axis="0 1 0" armature="0.01" damping="0.01"/>
+        <geom name="wheel_l" type="cylinder" group="2" size="0.04 0.01" euler="90 0 0" mass="0.2" friction="1.0 0.005 0.0001" priority="1" rgba=".1 .1 .1 1"/>
+      </body>
+      <body name="wheel_r" pos="-0.05 -0.12 -0.019999999999999997">
+        <joint name="wr" type="hinge" axis="0 1 0" armature="0.01" damping="0.01"/>
+        <geom name="wheel_r" type="cylinder" group="2" size="0.04 0.01" euler="90 0 0" mass="0.2" friction="1.0 0.005 0.0001" priority="1" rgba=".1 .1 .1 1"/>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <velocity name="ml" joint="wl" kv="5.0"/>
+    <velocity name="mr" joint="wr" kv="5.0"/>
+  </actuator>
+</mujoco>

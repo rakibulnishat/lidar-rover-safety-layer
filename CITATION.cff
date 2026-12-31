@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "Reinforcement learning or a safety layer? A simulation study of a LiDAR robot in environments it was not trained for: code and data"
+authors:
+  - given-names: "Md. Rakibul Hasan"
+    family-names: "Nishat"
+    affiliation: "Rajshahi University of Engineering & Technology"
+    orcid: "https://orcid.org/0009-0009-2880-344X"
+keywords:
+  - mobile robot navigation
+  - reinforcement learning
+  - safety layer
+  - LiDAR
+  - simulation

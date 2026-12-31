@@ -1,0 +1,13 @@
+hypothesis,p_error,outcome,diff,lo,hi,p_raw,p_holm
+H20 layer - no layer,0.02,reached,18.9333,16.099,21.7677,0.002,0.0117
+H20 layer - no layer,0.02,crashed,-39.1667,-41.7526,-36.5807,0.002,0.0117
+H20 layer - no layer,0.05,reached,13.6,10.7948,16.4052,0.002,0.0117
+H20 layer - no layer,0.05,crashed,-39.7667,-42.0896,-37.4437,0.002,0.0117
+H20 layer - no layer,0.1,reached,14.4333,10.7597,18.1069,0.002,0.0117
+H20 layer - no layer,0.1,crashed,-57.9,-62.0607,-53.7393,0.002,0.0117
+H21 with layer: error - exact,0.02,reached,-0.0333,-1.9158,1.8491,0.9844,1.0
+H21 with layer: error - exact,0.02,crashed,-0.1333,-0.9056,0.6389,0.7969,1.0
+H21 with layer: error - exact,0.05,reached,-6.7333,-8.787,-4.6796,0.002,0.0117
+H21 with layer: error - exact,0.05,crashed,0.4,-0.409,1.209,0.3105,0.9316
+H21 with layer: error - exact,0.1,reached,-27.1333,-30.8871,-23.3795,0.002,0.0117
+H21 with layer: error - exact,0.1,crashed,1.5333,0.6758,2.3909,0.0059,0.0234

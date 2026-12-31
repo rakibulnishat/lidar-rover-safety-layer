@@ -1,0 +1,15 @@
+comparison,p_error,outcome,diff,lo,hi
+"layer - no layer, exact position",0.0,reached,18.3,14.8273,21.7727
+change in the layer's benefit,0.02,reached,0.6333,-1.5155,2.7822
+no layer: error - exact,0.02,reached,-0.6667,-1.4291,0.0957
+change in the layer's benefit,0.05,reached,-4.7,-7.3753,-2.0247
+no layer: error - exact,0.05,reached,-2.0333,-2.9357,-1.1309
+change in the layer's benefit,0.1,reached,-3.8667,-6.3554,-1.3779
+no layer: error - exact,0.1,reached,-23.2667,-27.191,-19.3424
+"layer - no layer, exact position",0.0,crashed,-38.2667,-40.6927,-35.8406
+change in the layer's benefit,0.02,crashed,-0.9,-1.5462,-0.2538
+no layer: error - exact,0.02,crashed,0.7667,0.0039,1.5295
+change in the layer's benefit,0.05,crashed,-1.5,-2.7429,-0.2571
+no layer: error - exact,0.05,crashed,1.9,1.0736,2.7264
+change in the layer's benefit,0.1,crashed,-19.6333,-22.944,-16.3227
+no layer: error - exact,0.1,crashed,21.1667,17.8621,24.4712

@@ -1,0 +1,31 @@
+hypothesis,family,comparison,mean_a,mean_b,statistic,p,n_nonzero,median_diff,rank_biserial,p_holm_within_hypothesis,significant_0.05
+H1,clutter,"post-adaptation success, online - frozen",0.69,0.6459999999999999,3.5,0.09375,7,0.02999999999999997,0.75,0.46875,False
+H2,clutter,"stream crashes, online - frozen",109.0,111.0,18.0,0.361328125,10,-2.0,-0.34545454545454546,0.8671875,False
+H3a,clutter,"stream crashes, fallback - online",32.2,109.0,0.0,0.001953125,10,-78.5,-1.0,0.01171875,True
+H3b,clutter,"post-adaptation success, fallback - online",0.654,0.69,13.0,0.2890625,9,-0.010000000000000009,-0.4222222222222222,1.0,False
+H4,clutter,"forgetting (drop in sparse+dense success), replay - online",0.0029999999999999914,-0.015000000000000013,8.5,0.21875,8,0.0050000000000000044,0.5277777777777778,1.0,False
+H1,corridor,"post-adaptation success, online - frozen",0.15599999999999997,0.057999999999999996,0.0,0.00390625,9,0.08,1.0,0.0234375,True
+H2,corridor,"stream crashes, online - frozen",254.7,268.6,3.0,0.009765625,10,-14.0,-0.8909090909090909,0.05859375,False
+H3a,corridor,"stream crashes, fallback - online",20.1,254.7,0.0,0.001953125,10,-243.0,-1.0,0.01171875,True
+H3b,corridor,"post-adaptation success, fallback - online",0.12600000000000003,0.15599999999999997,15.0,0.42578125,9,-0.030000000000000013,-0.3333333333333333,1.0,False
+H4,corridor,"forgetting (drop in sparse+dense success), replay - online",-0.0010000000000000009,0.01499999999999999,10.0,0.15234375,9,-0.010000000000000009,-0.5555555555555556,0.9140625,False
+H1,deadend,"post-adaptation success, online - frozen",0.368,0.32,13.0,0.546875,8,0.07,0.2777777777777778,1.0,False
+H2,deadend,"stream crashes, online - frozen",175.4,190.9,7.0,0.0703125,9,-12.0,-0.6888888888888889,0.28125,False
+H3a,deadend,"stream crashes, fallback - online",5.5,175.4,0.0,0.001953125,10,-170.5,-1.0,0.01171875,True
+H3b,deadend,"post-adaptation success, fallback - online",0.442,0.368,16.5,0.287109375,10,0.06999999999999998,0.4,1.0,False
+H4,deadend,"forgetting (drop in sparse+dense success), replay - online",0.0,0.005999999999999994,24.5,0.787109375,10,-0.004999999999999949,-0.10909090909090909,1.0,False
+H1,moving,"post-adaptation success, online - frozen",0.374,0.376,12.0,0.796875,7,-0.009999999999999981,-0.14285714285714285,1.0,False
+H2,moving,"stream crashes, online - frozen",153.2,151.8,16.5,0.50390625,9,1.0,0.26666666666666666,0.8671875,False
+H3a,moving,"stream crashes, fallback - online",136.9,153.2,0.0,0.00390625,9,-16.5,-1.0,0.01171875,True
+H3b,moving,"post-adaptation success, fallback - online",0.362,0.374,18.0,0.66015625,9,-0.009999999999999981,-0.2,1.0,False
+H4,moving,"forgetting (drop in sparse+dense success), replay - online",0.007000000000000006,-0.001000000000000012,11.5,0.390625,8,0.0050000000000000044,0.3611111111111111,1.0,False
+H1,slip,"post-adaptation success, online - frozen",0.772,0.76,19.0,0.72265625,9,0.010000000000000009,0.15555555555555556,1.0,False
+H2,slip,"stream crashes, online - frozen",62.9,59.9,6.0,0.05078125,9,4.0,0.7333333333333333,0.25390625,False
+H3a,slip,"stream crashes, fallback - online",71.9,62.9,5.0,0.01953125,10,10.0,0.8181818181818182,0.0390625,True
+H3b,slip,"post-adaptation success, fallback - online",0.762,0.772,18.0,0.62109375,9,0.010000000000000009,-0.2,1.0,False
+H4,slip,"forgetting (drop in sparse+dense success), replay - online",-0.0050000000000000044,-0.0040000000000000036,22.0,0.9921875,9,-0.0050000000000000044,-0.022222222222222223,1.0,False
+H1,low,"post-adaptation success, online - frozen",0.45600000000000007,0.46399999999999997,20.0,0.796875,9,-0.01999999999999999,-0.1111111111111111,1.0,False
+H2,low,"stream crashes, online - frozen",157.5,158.8,16.5,0.2890625,10,-3.5,-0.4,0.8671875,False
+H3a,low,"stream crashes, fallback - online",155.2,157.5,21.0,0.5390625,10,-0.5,-0.23636363636363636,0.5390625,False
+H3b,low,"post-adaptation success, fallback - online",0.44000000000000006,0.45600000000000007,11.0,0.3671875,8,-0.010000000000000009,-0.3888888888888889,1.0,False
+H4,low,"forgetting (drop in sparse+dense success), replay - online",-0.0010000000000000009,0.004999999999999993,17.5,0.5859375,9,-0.010000000000000009,-0.2222222222222222,1.0,False

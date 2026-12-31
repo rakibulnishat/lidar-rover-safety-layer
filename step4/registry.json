@@ -1,0 +1,2016 @@
+{
+ "layouts": {
+  "validation": [
+   5000,
+   5599
+  ],
+  "long_streams": [
+   6000,
+   6999
+  ],
+  "families": [
+   "clutter",
+   "corridor",
+   "deadend",
+   "moving",
+   "slip",
+   "low"
+  ],
+  "all_solvable": true,
+  "n_checked": 9600,
+  "step3_replay_layout_seeds": [
+   3000,
+   3455
+  ],
+  "overlap_with_earlier_seeds": []
+ },
+ "checks_new_pieces": {
+  "low_ring_forward_m": 0.596,
+  "lidar_forward_m": 1.977,
+  "obstacle_face_m": 0.6,
+  "obs_unchanged_without_takeover": true,
+  "slip_cautious_share_validation_20_per_family": {
+   "slip": 0.75,
+   "others": 0.0
+  },
+  "slip_detection_median_step": 10,
+  "dwa2_reproducible": true
+ },
+ "run_lr0.0001_clutter_online_s0": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 61004,
+  "wall_s": 88.3,
+  "weight_change_l2": 1.9551,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_corridor_online_s0": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 113915,
+  "wall_s": 153.9,
+  "weight_change_l2": 3.6015,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_deadend_online_s0": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 85322,
+  "wall_s": 114.6,
+  "weight_change_l2": 2.8271,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_moving_online_s0": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 49531,
+  "wall_s": 74.7,
+  "weight_change_l2": 2.2287,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_low_online_s0": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 45179,
+  "wall_s": 65.9,
+  "weight_change_l2": 1.9847,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_slip_online_s0": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 77272,
+  "wall_s": 106.4,
+  "weight_change_l2": 2.213,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_clutter_online_s0": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 58637,
+  "wall_s": 84.6,
+  "weight_change_l2": 4.5631,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_corridor_online_s0": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 96134,
+  "wall_s": 130.8,
+  "weight_change_l2": 5.8873,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_deadend_online_s0": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 68597,
+  "wall_s": 95.9,
+  "weight_change_l2": 4.4795,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_moving_online_s0": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 48217,
+  "wall_s": 73.8,
+  "weight_change_l2": 5.3992,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_slip_online_s0": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 75100,
+  "wall_s": 102.4,
+  "weight_change_l2": 5.2343,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_low_online_s0": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 45557,
+  "wall_s": 65.2,
+  "weight_change_l2": 4.677,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_clutter_online_s0": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 58904,
+  "wall_s": 86.1,
+  "weight_change_l2": 11.7351,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_corridor_online_s0": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 67953,
+  "wall_s": 95.7,
+  "weight_change_l2": 9.8785,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_moving_online_s0": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 51173,
+  "wall_s": 77.9,
+  "weight_change_l2": 12.6253,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_deadend_online_s0": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 84157,
+  "wall_s": 115.4,
+  "weight_change_l2": 11.7606,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_low_online_s0": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 45422,
+  "wall_s": 69.5,
+  "weight_change_l2": 11.3229,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_slip_online_s0": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 92519,
+  "wall_s": 130.6,
+  "weight_change_l2": 13.6798,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_clutter_online_s1": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 56277,
+  "wall_s": 88.9,
+  "weight_change_l2": 1.9443,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_deadend_online_s1": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 58859,
+  "wall_s": 88.7,
+  "weight_change_l2": 2.373,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_corridor_online_s1": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 123782,
+  "wall_s": 176.7,
+  "weight_change_l2": 3.7027,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_moving_online_s1": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 47158,
+  "wall_s": 73.2,
+  "weight_change_l2": 1.9176,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_low_online_s1": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 44635,
+  "wall_s": 64.3,
+  "weight_change_l2": 1.7562,
+  "any_nan_weight": false
+ },
+ "run_lr0.0001_slip_online_s1": {
+  "lr": 0.0001,
+  "episodes": 600,
+  "env_steps": 75258,
+  "wall_s": 103.7,
+  "weight_change_l2": 2.4816,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_clutter_online_s1": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 58402,
+  "wall_s": 84.5,
+  "weight_change_l2": 4.4828,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_corridor_online_s1": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 101408,
+  "wall_s": 137.5,
+  "weight_change_l2": 5.6048,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_deadend_online_s1": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 58394,
+  "wall_s": 80.3,
+  "weight_change_l2": 4.2461,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_moving_online_s1": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 46401,
+  "wall_s": 68.8,
+  "weight_change_l2": 4.7469,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_slip_online_s1": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 74251,
+  "wall_s": 103.9,
+  "weight_change_l2": 5.3137,
+  "any_nan_weight": false
+ },
+ "run_lr0.0003_low_online_s1": {
+  "lr": 0.0003,
+  "episodes": 600,
+  "env_steps": 44132,
+  "wall_s": 65.3,
+  "weight_change_l2": 4.706,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_clutter_online_s1": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 56165,
+  "wall_s": 91.1,
+  "weight_change_l2": 11.898,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_deadend_online_s1": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 72490,
+  "wall_s": 99.5,
+  "weight_change_l2": 11.3275,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_moving_online_s1": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 48899,
+  "wall_s": 78.8,
+  "weight_change_l2": 12.5774,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_corridor_online_s1": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 196174,
+  "wall_s": 266.3,
+  "weight_change_l2": 14.7602,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_low_online_s1": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 44702,
+  "wall_s": 65.6,
+  "weight_change_l2": 10.8934,
+  "any_nan_weight": false
+ },
+ "run_lr0.001_slip_online_s1": {
+  "lr": 0.001,
+  "episodes": 600,
+  "env_steps": 80223,
+  "wall_s": 107.3,
+  "weight_change_l2": 13.3852,
+  "any_nan_weight": false
+ },
+ "lr_check": {
+  "rule": "fewest crashes over validation layouts 301-600, summed over 6 families and seeds 0-1; tie -> smaller rate",
+  "crashes_last300": {
+   "0.0001": 1726,
+   "0.0003": 1800,
+   "0.001": 1878
+  },
+  "chosen_lr": 0.0001
+ },
+ "run_long_clutter_online_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 106029,
+  "wall_s": 173.6,
+  "weight_change_l2": 2.673,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_replay_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 102963,
+  "wall_s": 175.4,
+  "weight_change_l2": 2.4334,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00011,
+   0.00036
+  ]
+ },
+ "run_v2_clutter_fallback2_s0": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 81619,
+  "wall_s": 371.1,
+  "weight_change_l2": 3.7602,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_online_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 197254,
+  "wall_s": 259.5,
+  "weight_change_l2": 4.4544,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_replay_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 134126,
+  "wall_s": 169.7,
+  "weight_change_l2": 3.7174,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.00082
+  ]
+ },
+ "run_v2_corridor_fallback2_s0": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 158201,
+  "wall_s": 682.6,
+  "weight_change_l2": 4.7218,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_online_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 172831,
+  "wall_s": 265.3,
+  "weight_change_l2": 3.5512,
+  "any_nan_weight": false
+ },
+ "run_v2_deadend_fallback2_s0": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 86850,
+  "wall_s": 400.5,
+  "weight_change_l2": 3.2976,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_replay_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 118966,
+  "wall_s": 190.0,
+  "weight_change_l2": 3.3134,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.00033
+  ]
+ },
+ "run_v2_moving_fallback2_s0": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 32181,
+  "wall_s": 151.1,
+  "weight_change_l2": 2.0579,
+  "any_nan_weight": false
+ },
+ "run_long_moving_online_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 82010,
+  "wall_s": 127.6,
+  "weight_change_l2": 2.6688,
+  "any_nan_weight": false
+ },
+ "run_long_moving_replay_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 83930,
+  "wall_s": 133.4,
+  "weight_change_l2": 2.6593,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.00023
+  ]
+ },
+ "run_long_slip_online_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 134385,
+  "wall_s": 205.6,
+  "weight_change_l2": 3.1274,
+  "any_nan_weight": false
+ },
+ "run_v2_slip_fallback2_s0": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 74389,
+  "wall_s": 327.8,
+  "weight_change_l2": 3.3948,
+  "any_nan_weight": false
+ },
+ "run_long_slip_replay_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 129543,
+  "wall_s": 192.2,
+  "weight_change_l2": 2.981,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.00038
+  ]
+ },
+ "run_long_low_online_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 77376,
+  "wall_s": 112.1,
+  "weight_change_l2": 2.4905,
+  "any_nan_weight": false
+ },
+ "run_v2_low_fallback2_s0": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 60488,
+  "wall_s": 268.9,
+  "weight_change_l2": 2.8808,
+  "any_nan_weight": false
+ },
+ "run_long_low_replay_s0": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 74866,
+  "wall_s": 127.9,
+  "weight_change_l2": 2.2983,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.00024
+  ]
+ },
+ "run_long_clutter_online_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 95716,
+  "wall_s": 120.4,
+  "weight_change_l2": 2.5468,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_replay_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 91626,
+  "wall_s": 132.2,
+  "weight_change_l2": 2.4164,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.0001,
+   0.00028
+  ]
+ },
+ "run_v2_clutter_fallback2_s1": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 81830,
+  "wall_s": 332.4,
+  "weight_change_l2": 3.7809,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_online_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 221566,
+  "wall_s": 295.9,
+  "weight_change_l2": 4.7147,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_replay_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 147316,
+  "wall_s": 213.6,
+  "weight_change_l2": 3.8761,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.00065
+  ]
+ },
+ "run_v2_corridor_fallback2_s1": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 159292,
+  "wall_s": 682.8,
+  "weight_change_l2": 5.0116,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_online_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 110780,
+  "wall_s": 151.5,
+  "weight_change_l2": 3.028,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_replay_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 84985,
+  "wall_s": 119.9,
+  "weight_change_l2": 2.8013,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.0003
+  ]
+ },
+ "run_v2_deadend_fallback2_s1": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 96711,
+  "wall_s": 420.4,
+  "weight_change_l2": 3.7052,
+  "any_nan_weight": false
+ },
+ "run_long_moving_online_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 76740,
+  "wall_s": 125.0,
+  "weight_change_l2": 2.3005,
+  "any_nan_weight": false
+ },
+ "run_v2_moving_fallback2_s1": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 32136,
+  "wall_s": 156.6,
+  "weight_change_l2": 2.3252,
+  "any_nan_weight": false
+ },
+ "run_long_moving_replay_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 76638,
+  "wall_s": 136.1,
+  "weight_change_l2": 2.2864,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.00019
+  ]
+ },
+ "run_long_slip_online_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 122214,
+  "wall_s": 194.8,
+  "weight_change_l2": 2.8644,
+  "any_nan_weight": false
+ },
+ "run_v2_slip_fallback2_s1": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 75882,
+  "wall_s": 359.3,
+  "weight_change_l2": 3.6887,
+  "any_nan_weight": false
+ },
+ "run_long_slip_replay_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 121480,
+  "wall_s": 197.5,
+  "weight_change_l2": 2.7788,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   9e-05,
+   0.00041
+  ]
+ },
+ "run_long_low_online_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 73539,
+  "wall_s": 105.6,
+  "weight_change_l2": 2.245,
+  "any_nan_weight": false
+ },
+ "run_v2_low_fallback2_s1": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 62408,
+  "wall_s": 273.1,
+  "weight_change_l2": 3.1279,
+  "any_nan_weight": false
+ },
+ "run_long_low_replay_s1": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 73726,
+  "wall_s": 109.2,
+  "weight_change_l2": 2.1428,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   4e-05,
+   0.00023
+  ]
+ },
+ "run_long_clutter_online_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 89113,
+  "wall_s": 119.6,
+  "weight_change_l2": 2.464,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_replay_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 86607,
+  "wall_s": 147.0,
+  "weight_change_l2": 2.3314,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   7e-05,
+   0.00025
+  ]
+ },
+ "run_v2_clutter_fallback2_s2": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 82032,
+  "wall_s": 365.7,
+  "weight_change_l2": 4.3199,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_online_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 178366,
+  "wall_s": 272.4,
+  "weight_change_l2": 5.015,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_replay_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 102693,
+  "wall_s": 151.7,
+  "weight_change_l2": 3.7764,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.0001,
+   0.00049
+  ]
+ },
+ "run_v2_corridor_fallback2_s2": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 148854,
+  "wall_s": 647.4,
+  "weight_change_l2": 5.3064,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_online_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 71915,
+  "wall_s": 73.4,
+  "weight_change_l2": 2.9677,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_replay_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 71160,
+  "wall_s": 116.3,
+  "weight_change_l2": 2.8022,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   6e-05,
+   0.00052
+  ]
+ },
+ "run_v2_deadend_fallback2_s2": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 107370,
+  "wall_s": 458.2,
+  "weight_change_l2": 4.0731,
+  "any_nan_weight": false
+ },
+ "run_v2_moving_fallback2_s2": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 32317,
+  "wall_s": 155.9,
+  "weight_change_l2": 2.2362,
+  "any_nan_weight": false
+ },
+ "run_long_moving_online_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 74251,
+  "wall_s": 114.5,
+  "weight_change_l2": 2.6745,
+  "any_nan_weight": false
+ },
+ "run_long_moving_replay_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 74532,
+  "wall_s": 97.0,
+  "weight_change_l2": 2.5633,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   2e-05,
+   0.00017
+  ]
+ },
+ "run_long_slip_online_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 119318,
+  "wall_s": 146.4,
+  "weight_change_l2": 2.797,
+  "any_nan_weight": false
+ },
+ "run_v2_slip_fallback2_s2": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 79051,
+  "wall_s": 335.1,
+  "weight_change_l2": 4.044,
+  "any_nan_weight": false
+ },
+ "run_long_slip_replay_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 115206,
+  "wall_s": 191.5,
+  "weight_change_l2": 2.6311,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   9e-05,
+   0.0004
+  ]
+ },
+ "run_long_low_online_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 71438,
+  "wall_s": 117.2,
+  "weight_change_l2": 2.2937,
+  "any_nan_weight": false
+ },
+ "run_v2_low_fallback2_s2": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 60854,
+  "wall_s": 276.4,
+  "weight_change_l2": 3.3965,
+  "any_nan_weight": false
+ },
+ "run_long_low_replay_s2": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 71065,
+  "wall_s": 114.1,
+  "weight_change_l2": 2.1639,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.00033
+  ]
+ },
+ "run_long_clutter_online_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 102309,
+  "wall_s": 130.4,
+  "weight_change_l2": 2.6144,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_replay_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 97899,
+  "wall_s": 141.0,
+  "weight_change_l2": 2.5083,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00017,
+   0.00065
+  ]
+ },
+ "run_v2_clutter_fallback2_s3": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 81053,
+  "wall_s": 334.6,
+  "weight_change_l2": 3.8491,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_online_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 214575,
+  "wall_s": 291.0,
+  "weight_change_l2": 5.2599,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_replay_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 226733,
+  "wall_s": 283.1,
+  "weight_change_l2": 5.1067,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00015,
+   0.00088
+  ]
+ },
+ "run_v2_corridor_fallback2_s3": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 164078,
+  "wall_s": 654.0,
+  "weight_change_l2": 5.0435,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_online_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 191438,
+  "wall_s": 241.1,
+  "weight_change_l2": 3.6036,
+  "any_nan_weight": false
+ },
+ "run_v2_deadend_fallback2_s3": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 104527,
+  "wall_s": 451.8,
+  "weight_change_l2": 3.6844,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_replay_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 187336,
+  "wall_s": 242.9,
+  "weight_change_l2": 3.5927,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   7e-05,
+   0.00072
+  ]
+ },
+ "run_v2_moving_fallback2_s3": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 30784,
+  "wall_s": 140.4,
+  "weight_change_l2": 2.1665,
+  "any_nan_weight": false
+ },
+ "run_long_moving_online_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 83283,
+  "wall_s": 129.1,
+  "weight_change_l2": 2.6994,
+  "any_nan_weight": false
+ },
+ "run_long_moving_replay_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 82600,
+  "wall_s": 131.8,
+  "weight_change_l2": 2.5096,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   6e-05,
+   0.0002
+  ]
+ },
+ "run_long_slip_online_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 126642,
+  "wall_s": 172.5,
+  "weight_change_l2": 2.9259,
+  "any_nan_weight": false
+ },
+ "run_v2_slip_fallback2_s3": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 76899,
+  "wall_s": 333.5,
+  "weight_change_l2": 3.6279,
+  "any_nan_weight": false
+ },
+ "run_long_slip_replay_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 130368,
+  "wall_s": 183.0,
+  "weight_change_l2": 2.7587,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00012,
+   0.00041
+  ]
+ },
+ "run_long_low_online_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 76183,
+  "wall_s": 109.4,
+  "weight_change_l2": 2.3264,
+  "any_nan_weight": false
+ },
+ "run_v2_low_fallback2_s3": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 62300,
+  "wall_s": 277.4,
+  "weight_change_l2": 2.9674,
+  "any_nan_weight": false
+ },
+ "run_long_low_replay_s3": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 74577,
+  "wall_s": 110.3,
+  "weight_change_l2": 2.3138,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.0002
+  ]
+ },
+ "run_long_clutter_online_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 101249,
+  "wall_s": 141.0,
+  "weight_change_l2": 2.6053,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_replay_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 94883,
+  "wall_s": 135.0,
+  "weight_change_l2": 2.3939,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00011,
+   0.0004
+  ]
+ },
+ "run_v2_clutter_fallback2_s4": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 85145,
+  "wall_s": 365.7,
+  "weight_change_l2": 3.6879,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_online_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 246306,
+  "wall_s": 332.1,
+  "weight_change_l2": 5.0053,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_replay_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 185461,
+  "wall_s": 279.7,
+  "weight_change_l2": 4.2085,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   7e-05,
+   0.0006
+  ]
+ },
+ "run_v2_corridor_fallback2_s4": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 162469,
+  "wall_s": 735.0,
+  "weight_change_l2": 4.637,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_online_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 108545,
+  "wall_s": 148.6,
+  "weight_change_l2": 3.0859,
+  "any_nan_weight": false
+ },
+ "run_v2_deadend_fallback2_s4": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 72886,
+  "wall_s": 319.6,
+  "weight_change_l2": 3.0035,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_replay_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 95182,
+  "wall_s": 136.3,
+  "weight_change_l2": 2.9222,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   7e-05,
+   0.00034
+  ]
+ },
+ "run_v2_moving_fallback2_s4": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 30575,
+  "wall_s": 140.5,
+  "weight_change_l2": 1.7988,
+  "any_nan_weight": false
+ },
+ "run_long_moving_online_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 80085,
+  "wall_s": 124.6,
+  "weight_change_l2": 2.5797,
+  "any_nan_weight": false
+ },
+ "run_long_moving_replay_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 81846,
+  "wall_s": 127.1,
+  "weight_change_l2": 2.4529,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   7e-05,
+   0.00027
+  ]
+ },
+ "run_long_slip_online_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 138213,
+  "wall_s": 177.5,
+  "weight_change_l2": 3.1273,
+  "any_nan_weight": false
+ },
+ "run_v2_slip_fallback2_s4": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 75947,
+  "wall_s": 264.3,
+  "weight_change_l2": 3.276,
+  "any_nan_weight": false
+ },
+ "run_long_slip_replay_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 127706,
+  "wall_s": 168.4,
+  "weight_change_l2": 2.7625,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00016,
+   0.00032
+  ]
+ },
+ "run_long_low_online_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 75551,
+  "wall_s": 102.6,
+  "weight_change_l2": 2.4707,
+  "any_nan_weight": false
+ },
+ "run_long_low_replay_s4": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 75762,
+  "wall_s": 93.6,
+  "weight_change_l2": 2.1661,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   8e-05,
+   0.00028
+  ]
+ },
+ "run_v2_low_fallback2_s4": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 61474,
+  "wall_s": 229.3,
+  "weight_change_l2": 2.6942,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_online_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 105787,
+  "wall_s": 129.7,
+  "weight_change_l2": 2.5452,
+  "any_nan_weight": false
+ },
+ "run_v2_clutter_fallback2_s5": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 78907,
+  "wall_s": 319.2,
+  "weight_change_l2": 3.5049,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_replay_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 103591,
+  "wall_s": 149.2,
+  "weight_change_l2": 2.5021,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   6e-05,
+   0.00053
+  ]
+ },
+ "run_long_corridor_online_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 284863,
+  "wall_s": 364.3,
+  "weight_change_l2": 5.6345,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_replay_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 167959,
+  "wall_s": 217.2,
+  "weight_change_l2": 4.3935,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.0005
+  ]
+ },
+ "run_v2_corridor_fallback2_s5": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 160329,
+  "wall_s": 690.9,
+  "weight_change_l2": 4.7538,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_online_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 108016,
+  "wall_s": 159.7,
+  "weight_change_l2": 2.8829,
+  "any_nan_weight": false
+ },
+ "run_v2_deadend_fallback2_s5": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 93625,
+  "wall_s": 430.4,
+  "weight_change_l2": 3.3334,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_replay_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 115963,
+  "wall_s": 188.6,
+  "weight_change_l2": 3.2276,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.00053
+  ]
+ },
+ "run_v2_moving_fallback2_s5": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 32616,
+  "wall_s": 152.8,
+  "weight_change_l2": 2.0572,
+  "any_nan_weight": false
+ },
+ "run_long_moving_online_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 85138,
+  "wall_s": 132.7,
+  "weight_change_l2": 2.6239,
+  "any_nan_weight": false
+ },
+ "run_long_moving_replay_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 82940,
+  "wall_s": 134.5,
+  "weight_change_l2": 2.5613,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   9e-05,
+   0.00033
+  ]
+ },
+ "run_long_slip_online_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 136626,
+  "wall_s": 190.2,
+  "weight_change_l2": 2.9962,
+  "any_nan_weight": false
+ },
+ "run_v2_slip_fallback2_s5": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 72147,
+  "wall_s": 335.1,
+  "weight_change_l2": 3.3743,
+  "any_nan_weight": false
+ },
+ "run_long_slip_replay_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 132096,
+  "wall_s": 186.3,
+  "weight_change_l2": 2.6908,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   5e-05,
+   0.00052
+  ]
+ },
+ "run_long_low_online_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 75975,
+  "wall_s": 106.4,
+  "weight_change_l2": 2.236,
+  "any_nan_weight": false
+ },
+ "run_v2_low_fallback2_s5": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 59870,
+  "wall_s": 278.0,
+  "weight_change_l2": 2.8815,
+  "any_nan_weight": false
+ },
+ "run_long_low_replay_s5": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 75595,
+  "wall_s": 110.8,
+  "weight_change_l2": 2.1405,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   5e-05,
+   0.00032
+  ]
+ },
+ "run_long_clutter_online_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 92190,
+  "wall_s": 129.4,
+  "weight_change_l2": 2.371,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_replay_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 90522,
+  "wall_s": 133.1,
+  "weight_change_l2": 2.392,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   7e-05,
+   0.0003
+  ]
+ },
+ "run_v2_clutter_fallback2_s6": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 83429,
+  "wall_s": 368.8,
+  "weight_change_l2": 4.0549,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_online_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 133369,
+  "wall_s": 174.6,
+  "weight_change_l2": 4.3963,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_replay_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 110542,
+  "wall_s": 155.0,
+  "weight_change_l2": 4.1627,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   4e-05,
+   0.00072
+  ]
+ },
+ "run_v2_corridor_fallback2_s6": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 158575,
+  "wall_s": 700.5,
+  "weight_change_l2": 5.0487,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_online_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 88900,
+  "wall_s": 125.8,
+  "weight_change_l2": 2.9922,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_replay_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 79386,
+  "wall_s": 118.0,
+  "weight_change_l2": 3.0601,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   4e-05,
+   0.00044
+  ]
+ },
+ "run_v2_deadend_fallback2_s6": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 102976,
+  "wall_s": 457.4,
+  "weight_change_l2": 3.7806,
+  "any_nan_weight": false
+ },
+ "run_v2_moving_fallback2_s6": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 29076,
+  "wall_s": 136.6,
+  "weight_change_l2": 2.2141,
+  "any_nan_weight": false
+ },
+ "run_long_moving_online_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 76569,
+  "wall_s": 122.7,
+  "weight_change_l2": 2.386,
+  "any_nan_weight": false
+ },
+ "run_long_moving_replay_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 76078,
+  "wall_s": 124.6,
+  "weight_change_l2": 2.5285,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   4e-05,
+   0.00022
+  ]
+ },
+ "run_long_slip_online_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 121204,
+  "wall_s": 167.1,
+  "weight_change_l2": 2.8292,
+  "any_nan_weight": false
+ },
+ "run_v2_slip_fallback2_s6": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 77933,
+  "wall_s": 348.8,
+  "weight_change_l2": 3.8362,
+  "any_nan_weight": false
+ },
+ "run_long_slip_replay_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 120007,
+  "wall_s": 173.8,
+  "weight_change_l2": 2.642,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   5e-05,
+   0.00066
+  ]
+ },
+ "run_long_low_online_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 73652,
+  "wall_s": 105.2,
+  "weight_change_l2": 2.4399,
+  "any_nan_weight": false
+ },
+ "run_v2_low_fallback2_s6": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 63349,
+  "wall_s": 280.7,
+  "weight_change_l2": 3.3001,
+  "any_nan_weight": false
+ },
+ "run_long_low_replay_s6": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 72084,
+  "wall_s": 107.1,
+  "weight_change_l2": 2.1684,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   4e-05,
+   0.00029
+  ]
+ },
+ "run_long_clutter_online_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 89417,
+  "wall_s": 127.0,
+  "weight_change_l2": 2.2915,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_replay_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 89241,
+  "wall_s": 133.4,
+  "weight_change_l2": 2.2212,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00014,
+   0.00028
+  ]
+ },
+ "run_v2_clutter_fallback2_s7": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 81940,
+  "wall_s": 362.7,
+  "weight_change_l2": 3.8074,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_online_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 140534,
+  "wall_s": 180.4,
+  "weight_change_l2": 4.4806,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_replay_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 102139,
+  "wall_s": 125.1,
+  "weight_change_l2": 3.4578,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   8e-05,
+   0.0004
+  ]
+ },
+ "run_v2_corridor_fallback2_s7": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 150281,
+  "wall_s": 609.4,
+  "weight_change_l2": 4.829,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_online_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 95072,
+  "wall_s": 128.6,
+  "weight_change_l2": 3.052,
+  "any_nan_weight": false
+ },
+ "run_v2_deadend_fallback2_s7": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 96041,
+  "wall_s": 407.4,
+  "weight_change_l2": 3.718,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_replay_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 90342,
+  "wall_s": 130.1,
+  "weight_change_l2": 3.0651,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   6e-05,
+   0.00051
+  ]
+ },
+ "run_v2_moving_fallback2_s7": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 29601,
+  "wall_s": 137.9,
+  "weight_change_l2": 2.0522,
+  "any_nan_weight": false
+ },
+ "run_long_moving_online_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 74338,
+  "wall_s": 108.3,
+  "weight_change_l2": 2.4745,
+  "any_nan_weight": false
+ },
+ "run_long_moving_replay_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 76538,
+  "wall_s": 114.1,
+  "weight_change_l2": 2.3336,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   4e-05,
+   0.00022
+  ]
+ },
+ "run_long_slip_online_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 121824,
+  "wall_s": 157.0,
+  "weight_change_l2": 2.8216,
+  "any_nan_weight": false
+ },
+ "run_v2_slip_fallback2_s7": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 77035,
+  "wall_s": 332.5,
+  "weight_change_l2": 3.7143,
+  "any_nan_weight": false
+ },
+ "run_long_slip_replay_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 117576,
+  "wall_s": 168.6,
+  "weight_change_l2": 2.694,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00012,
+   0.00049
+  ]
+ },
+ "run_long_low_online_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 74265,
+  "wall_s": 110.1,
+  "weight_change_l2": 2.3432,
+  "any_nan_weight": false
+ },
+ "run_v2_low_fallback2_s7": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 62008,
+  "wall_s": 281.4,
+  "weight_change_l2": 3.1291,
+  "any_nan_weight": false
+ },
+ "run_long_low_replay_s7": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 73811,
+  "wall_s": 123.0,
+  "weight_change_l2": 2.0587,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   5e-05,
+   0.00028
+  ]
+ },
+ "run_long_clutter_online_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 94674,
+  "wall_s": 127.4,
+  "weight_change_l2": 2.6983,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_replay_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 93375,
+  "wall_s": 139.7,
+  "weight_change_l2": 2.5157,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   5e-05,
+   0.0004
+  ]
+ },
+ "run_v2_clutter_fallback2_s8": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 80062,
+  "wall_s": 353.8,
+  "weight_change_l2": 3.7752,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_online_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 126815,
+  "wall_s": 170.2,
+  "weight_change_l2": 3.9908,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_replay_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 113601,
+  "wall_s": 168.0,
+  "weight_change_l2": 3.7499,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   3e-05,
+   0.0006
+  ]
+ },
+ "run_v2_corridor_fallback2_s8": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 152117,
+  "wall_s": 635.1,
+  "weight_change_l2": 4.8888,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_online_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 91413,
+  "wall_s": 124.2,
+  "weight_change_l2": 2.8762,
+  "any_nan_weight": false
+ },
+ "run_v2_deadend_fallback2_s8": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 90084,
+  "wall_s": 384.5,
+  "weight_change_l2": 3.6385,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_replay_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 85853,
+  "wall_s": 121.8,
+  "weight_change_l2": 2.7132,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   4e-05,
+   0.00039
+  ]
+ },
+ "run_v2_moving_fallback2_s8": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 32402,
+  "wall_s": 146.8,
+  "weight_change_l2": 2.1543,
+  "any_nan_weight": false
+ },
+ "run_long_moving_online_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 82122,
+  "wall_s": 126.1,
+  "weight_change_l2": 2.6795,
+  "any_nan_weight": false
+ },
+ "run_long_moving_replay_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 77913,
+  "wall_s": 124.9,
+  "weight_change_l2": 2.5865,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   5e-05,
+   0.0003
+  ]
+ },
+ "run_long_slip_online_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 123942,
+  "wall_s": 173.5,
+  "weight_change_l2": 2.857,
+  "any_nan_weight": false
+ },
+ "run_v2_slip_fallback2_s8": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 71298,
+  "wall_s": 330.2,
+  "weight_change_l2": 3.611,
+  "any_nan_weight": false
+ },
+ "run_long_slip_replay_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 123625,
+  "wall_s": 179.2,
+  "weight_change_l2": 2.696,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   5e-05,
+   0.00047
+  ]
+ },
+ "run_long_low_online_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 73728,
+  "wall_s": 102.4,
+  "weight_change_l2": 2.5456,
+  "any_nan_weight": false
+ },
+ "run_v2_low_fallback2_s8": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 58987,
+  "wall_s": 246.5,
+  "weight_change_l2": 2.9413,
+  "any_nan_weight": false
+ },
+ "run_long_low_replay_s8": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 74509,
+  "wall_s": 106.0,
+  "weight_change_l2": 2.2564,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   9e-05,
+   0.00023
+  ]
+ },
+ "run_long_clutter_online_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 101525,
+  "wall_s": 136.9,
+  "weight_change_l2": 2.6117,
+  "any_nan_weight": false
+ },
+ "run_long_clutter_replay_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 99940,
+  "wall_s": 145.1,
+  "weight_change_l2": 2.3496,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   7e-05,
+   0.00047
+  ]
+ },
+ "run_v2_clutter_fallback2_s9": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 84268,
+  "wall_s": 371.1,
+  "weight_change_l2": 3.8777,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_online_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 305227,
+  "wall_s": 362.2,
+  "weight_change_l2": 4.9295,
+  "any_nan_weight": false
+ },
+ "run_v2_corridor_fallback2_s9": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 159600,
+  "wall_s": 671.4,
+  "weight_change_l2": 5.0403,
+  "any_nan_weight": false
+ },
+ "run_long_corridor_replay_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 219528,
+  "wall_s": 274.5,
+  "weight_change_l2": 4.2986,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00011,
+   0.00092
+  ]
+ },
+ "run_long_deadend_online_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 113320,
+  "wall_s": 146.9,
+  "weight_change_l2": 3.0903,
+  "any_nan_weight": false
+ },
+ "run_v2_deadend_fallback2_s9": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 87854,
+  "wall_s": 385.4,
+  "weight_change_l2": 3.3749,
+  "any_nan_weight": false
+ },
+ "run_long_deadend_replay_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 109647,
+  "wall_s": 156.2,
+  "weight_change_l2": 2.704,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00012,
+   0.00032
+  ]
+ },
+ "run_long_moving_online_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 85792,
+  "wall_s": 125.2,
+  "weight_change_l2": 2.6158,
+  "any_nan_weight": false
+ },
+ "run_v2_moving_fallback2_s9": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 32552,
+  "wall_s": 142.3,
+  "weight_change_l2": 1.9299,
+  "any_nan_weight": false
+ },
+ "run_long_moving_replay_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 84195,
+  "wall_s": 128.1,
+  "weight_change_l2": 2.4768,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   5e-05,
+   0.00038
+  ]
+ },
+ "run_long_slip_online_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 131736,
+  "wall_s": 176.9,
+  "weight_change_l2": 2.926,
+  "any_nan_weight": false
+ },
+ "run_v2_slip_fallback2_s9": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 76804,
+  "wall_s": 336.0,
+  "weight_change_l2": 3.4586,
+  "any_nan_weight": false
+ },
+ "run_long_slip_replay_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 131788,
+  "wall_s": 182.0,
+  "weight_change_l2": 2.6412,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   0.00011,
+   0.00043
+  ]
+ },
+ "run_long_low_online_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 78624,
+  "wall_s": 98.5,
+  "weight_change_l2": 2.3797,
+  "any_nan_weight": false
+ },
+ "run_v2_low_fallback2_s9": {
+  "lr": 0.0001,
+  "episodes": 300,
+  "env_steps": 68335,
+  "wall_s": 283.0,
+  "weight_change_l2": 3.16,
+  "any_nan_weight": false
+ },
+ "run_long_low_replay_s9": {
+  "lr": 0.0001,
+  "episodes": 1000,
+  "env_steps": 76516,
+  "wall_s": 110.1,
+  "weight_change_l2": 2.1338,
+  "any_nan_weight": false,
+  "distill_loss_first_last": [
+   6e-05,
+   0.00024
+  ]
+ }
+}

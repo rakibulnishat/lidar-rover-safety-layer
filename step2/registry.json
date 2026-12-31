@@ -1,0 +1,316 @@
+{
+ "train_s1_1000k": {
+  "seed": 1,
+  "status": "finished",
+  "resumed_from": 0,
+  "resumed": false,
+  "timesteps": 1003520,
+  "wall_s_this_call": 875,
+  "steps_per_s_this_call": 1142.5,
+  "model": "step2/ppo_seed1_1000k.zip"
+ },
+ "train_s0_1000k": {
+  "seed": 0,
+  "status": "finished",
+  "resumed_from": 0,
+  "resumed": false,
+  "timesteps": 1003520,
+  "wall_s_this_call": 878,
+  "steps_per_s_this_call": 1138.9,
+  "model": "step2/ppo_seed0_1000k.zip"
+ },
+ "pilot_gate": {
+  "rule": "seed 0 frozen success on held-out sparse+dense layouts (seeds 0-49) >= 0.60 at 1M steps",
+  "seed0_success": 0.87,
+  "passed": true,
+  "seed1_success_for_reference": 0.86,
+  "still_rising": false,
+  "curve_note": "Checkpoint-stamped bins were too coarse (0-572k vs 572k-1M). Recomputed from cumulative episode steps: mean training success of seeds 0-1 per 100k window = 0.864 (400-500k), 0.874, 0.877, 0.870, 0.874, 0.891 (900k-1M); +0.014 from the 600-700k to the 900k-1M window, under the 0.05 rule: keep 2M steps per seed."
+ },
+ "train_s0_2000k": {
+  "seed": 0,
+  "status": "finished",
+  "resumed_from": 1003520,
+  "resumed": true,
+  "timesteps": 2002944,
+  "wall_s_this_call": 836,
+  "steps_per_s_this_call": 1192.6,
+  "model": "step2/ppo_seed0_2000k.zip"
+ },
+ "train_s1_2000k": {
+  "seed": 1,
+  "status": "finished",
+  "resumed_from": 1003520,
+  "resumed": true,
+  "timesteps": 2002944,
+  "wall_s_this_call": 835,
+  "steps_per_s_this_call": 1193.9,
+  "model": "step2/ppo_seed1_2000k.zip"
+ },
+ "train_s3_2000k": {
+  "seed": 3,
+  "status": "finished",
+  "resumed_from": 0,
+  "resumed": false,
+  "timesteps": 2002944,
+  "wall_s_this_call": 1759,
+  "steps_per_s_this_call": 1137.0,
+  "model": "step2/ppo_seed3_2000k.zip"
+ },
+ "train_s2_2000k": {
+  "seed": 2,
+  "status": "finished",
+  "resumed_from": 0,
+  "resumed": false,
+  "timesteps": 2002944,
+  "wall_s_this_call": 1798,
+  "steps_per_s_this_call": 1112.2,
+  "model": "step2/ppo_seed2_2000k.zip"
+ },
+ "train_s5_2000k": {
+  "seed": 5,
+  "status": "finished",
+  "resumed_from": 0,
+  "resumed": false,
+  "timesteps": 2002944,
+  "wall_s_this_call": 1717,
+  "steps_per_s_this_call": 1165.0,
+  "model": "step2/ppo_seed5_2000k.zip"
+ },
+ "train_s4_2000k": {
+  "seed": 4,
+  "status": "finished",
+  "resumed_from": 0,
+  "resumed": false,
+  "timesteps": 2002944,
+  "wall_s_this_call": 1707,
+  "steps_per_s_this_call": 1171.9,
+  "model": "step2/ppo_seed4_2000k.zip"
+ },
+ "train_s7_2000k": {
+  "seed": 7,
+  "status": "finished",
+  "resumed_from": 0,
+  "resumed": false,
+  "timesteps": 2002944,
+  "wall_s_this_call": 1854,
+  "steps_per_s_this_call": 1078.6,
+  "model": "step2/ppo_seed7_2000k.zip"
+ },
+ "train_s6_2000k": {
+  "seed": 6,
+  "status": "finished",
+  "resumed_from": 0,
+  "resumed": false,
+  "timesteps": 2002944,
+  "wall_s_this_call": 1857,
+  "steps_per_s_this_call": 1077.3,
+  "model": "step2/ppo_seed6_2000k.zip"
+ },
+ "train_s9_2000k": {
+  "seed": 9,
+  "status": "finished",
+  "resumed_from": 0,
+  "resumed": false,
+  "timesteps": 2002944,
+  "wall_s_this_call": 1722,
+  "steps_per_s_this_call": 1161.5,
+  "model": "step2/ppo_seed9_2000k.zip"
+ },
+ "train_s8_2000k": {
+  "seed": 8,
+  "status": "finished",
+  "resumed_from": 0,
+  "resumed": false,
+  "timesteps": 2002944,
+  "wall_s_this_call": 1719,
+  "steps_per_s_this_call": 1163.3,
+  "model": "step2/ppo_seed8_2000k.zip"
+ },
+ "checks": {
+  "training_episodes_logged": 181571,
+  "min_training_layout_seed": 1000177,
+  "no_eval_seed_in_training": true,
+  "training_families": [
+   "dense",
+   "sparse"
+  ],
+  "steps_logged_per_seed": {
+   "0": 2002582,
+   "1": 2002540,
+   "2": 2002850,
+   "3": 2002770,
+   "4": 2002775,
+   "5": 2002763,
+   "6": 2002715,
+   "7": 2002728,
+   "8": 2002816,
+   "9": 2002793
+  },
+  "resumed_runs": {
+   "train_s0_2000k": {
+    "resumed_from": 1003520,
+    "final": 2002944
+   },
+   "train_s1_2000k": {
+    "resumed_from": 1003520,
+    "final": 2002944
+   }
+  },
+  "any_nan_return": false,
+  "train_success_last_vs_peak_200k": {
+   "0": {
+    "last_window": 0.903,
+    "peak_window": 0.908
+   },
+   "1": {
+    "last_window": 0.865,
+    "peak_window": 0.901
+   },
+   "2": {
+    "last_window": 0.859,
+    "peak_window": 0.88
+   },
+   "3": {
+    "last_window": 0.882,
+    "peak_window": 0.912
+   },
+   "4": {
+    "last_window": 0.869,
+    "peak_window": 0.915
+   },
+   "5": {
+    "last_window": 0.911,
+    "peak_window": 0.92
+   },
+   "6": {
+    "last_window": 0.882,
+    "peak_window": 0.886
+   },
+   "7": {
+    "last_window": 0.899,
+    "peak_window": 0.902
+   },
+   "8": {
+    "last_window": 0.895,
+    "peak_window": 0.899
+   },
+   "9": {
+    "last_window": 0.848,
+    "peak_window": 0.893
+   }
+  },
+  "collapse_seen": false,
+  "weight_distance_between_seeds_min": 71.44,
+  "layout_outcome_agreement_between_seeds": {
+   "min": 0.642,
+   "max": 0.853
+  }
+ },
+ "frozen_vs_dwa": [
+  {
+   "family": "sparse",
+   "ppo_success_mean": 0.972,
+   "ppo_success_sd": 0.014,
+   "ppo_crash_mean": 0.028,
+   "ppo_crash_sd": 0.014,
+   "ppo_timeout_mean": 0.0,
+   "dwa_success": 1.0,
+   "dwa_crash": 0.0,
+   "dwa_timeout": 0.0,
+   "only_ppo_reached": 0.0,
+   "only_dwa_reached": 0.028
+  },
+  {
+   "family": "dense",
+   "ppo_success_mean": 0.746,
+   "ppo_success_sd": 0.039,
+   "ppo_crash_mean": 0.254,
+   "ppo_crash_sd": 0.039,
+   "ppo_timeout_mean": 0.0,
+   "dwa_success": 0.76,
+   "dwa_crash": 0.12,
+   "dwa_timeout": 0.12,
+   "only_ppo_reached": 0.124,
+   "only_dwa_reached": 0.138
+  },
+  {
+   "family": "clutter",
+   "ppo_success_mean": 0.646,
+   "ppo_success_sd": 0.057,
+   "ppo_crash_mean": 0.352,
+   "ppo_crash_sd": 0.054,
+   "ppo_timeout_mean": 0.002,
+   "dwa_success": 0.78,
+   "dwa_crash": 0.1,
+   "dwa_timeout": 0.12,
+   "only_ppo_reached": 0.078,
+   "only_dwa_reached": 0.212
+  },
+  {
+   "family": "corridor",
+   "ppo_success_mean": 0.058,
+   "ppo_success_sd": 0.054,
+   "ppo_crash_mean": 0.908,
+   "ppo_crash_sd": 0.064,
+   "ppo_timeout_mean": 0.034,
+   "dwa_success": 0.16,
+   "dwa_crash": 0.0,
+   "dwa_timeout": 0.84,
+   "only_ppo_reached": 0.042,
+   "only_dwa_reached": 0.144
+  },
+  {
+   "family": "deadend",
+   "ppo_success_mean": 0.32,
+   "ppo_success_sd": 0.172,
+   "ppo_crash_mean": 0.668,
+   "ppo_crash_sd": 0.183,
+   "ppo_timeout_mean": 0.012,
+   "dwa_success": 0.3,
+   "dwa_crash": 0.04,
+   "dwa_timeout": 0.66,
+   "only_ppo_reached": 0.172,
+   "only_dwa_reached": 0.152
+  },
+  {
+   "family": "moving",
+   "ppo_success_mean": 0.376,
+   "ppo_success_sd": 0.048,
+   "ppo_crash_mean": 0.624,
+   "ppo_crash_sd": 0.048,
+   "ppo_timeout_mean": 0.0,
+   "dwa_success": 0.46,
+   "dwa_crash": 0.54,
+   "dwa_timeout": 0.0,
+   "only_ppo_reached": 0.116,
+   "only_dwa_reached": 0.2
+  },
+  {
+   "family": "slip",
+   "ppo_success_mean": 0.76,
+   "ppo_success_sd": 0.057,
+   "ppo_crash_mean": 0.24,
+   "ppo_crash_sd": 0.057,
+   "ppo_timeout_mean": 0.0,
+   "dwa_success": 0.3,
+   "dwa_crash": 0.68,
+   "dwa_timeout": 0.02,
+   "only_ppo_reached": 0.51,
+   "only_dwa_reached": 0.05
+  },
+  {
+   "family": "low",
+   "ppo_success_mean": 0.464,
+   "ppo_success_sd": 0.042,
+   "ppo_crash_mean": 0.536,
+   "ppo_crash_sd": 0.042,
+   "ppo_timeout_mean": 0.0,
+   "dwa_success": 0.44,
+   "dwa_crash": 0.56,
+   "dwa_timeout": 0.0,
+   "only_ppo_reached": 0.156,
+   "only_dwa_reached": 0.132
+  }
+ ]
+}

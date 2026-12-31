@@ -1,0 +1,546 @@
+{
+ "config": {
+  "robot": {
+   "chassis_hx": 0.15,
+   "chassis_hy": 0.1,
+   "chassis_hz": 0.04,
+   "chassis_z": 0.06,
+   "chassis_mass": 2.0,
+   "wheel_radius": 0.04,
+   "wheel_halfwidth": 0.01,
+   "wheel_track": 0.24,
+   "wheel_x": -0.05,
+   "wheel_mass": 0.2,
+   "wheel_friction": 1.0,
+   "motor_kv": 5.0,
+   "v_max": 0.5,
+   "w_max": 1.5,
+   "a_max": 1.0,
+   "alpha_max": 3.0,
+   "radius": 0.2,
+   "lidar_height": 0.15,
+   "n_beams": 72,
+   "range_max": 3.5,
+   "noise_std": 0.01,
+   "dropout": 0.01
+  },
+  "sim": {
+   "timestep": 0.005,
+   "substeps": 20,
+   "max_steps": 600,
+   "goal_tol": 0.3,
+   "arena": 6.0,
+   "wall_h": 0.4,
+   "r_progress": 5.0,
+   "r_goal": 10.0,
+   "r_collision": -10.0,
+   "r_time": -0.01
+  }
+ },
+ "versions": {
+  "navsim": "0.1.0",
+  "mujoco": "4.2.0",
+  "numpy": "2.5.3"
+ },
+ "unit_checks": {
+  "lidar": {
+   "front_box_face": {
+    "expected_m": 2.2,
+    "measured_m": 2.2
+   },
+   "left_wall": {
+    "expected_m": 3.0,
+    "measured_m": 3.0
+   },
+   "back_wall": {
+    "expected_m": 0.6,
+    "measured_m": 0.6
+   }
+  },
+  "lidar_max_abs_error_m": 0.0,
+  "kinematics": {
+   "v0.3_w0.0": {
+    "v_meas": 0.299,
+    "w_meas": 0.0
+   },
+   "v0.5_w0.0": {
+    "v_meas": 0.498,
+    "w_meas": 0.0
+   },
+   "v0.0_w1.0": {
+    "v_meas": 0.049,
+    "w_meas": 0.986
+   },
+   "v0.0_w1.5": {
+    "v_meas": 0.074,
+    "w_meas": 1.485
+   },
+   "v0.3_w0.8": {
+    "v_meas": 0.301,
+    "w_meas": 0.785
+   }
+  },
+  "collision_detected": true,
+  "collision_rover_x_expected_about": -0.35,
+  "collision_rover_x": -0.348,
+  "false_collisions_spinning_200_steps": 0,
+  "low_obstacle_scan_front_m": 3.5,
+  "low_obstacle_collides": true,
+  "braking_distance_m_ideal_0.125": {
+   "mu_1.0": 0.103,
+   "mu_0.12": 0.149,
+   "mu_0.06": 0.292
+  },
+  "deterministic": true,
+  "layouts": {
+   "sparse": {
+    "n": 20,
+    "all_solvable_and_reproducible": true,
+    "mean_attempts": 1.0,
+    "ms_per_layout": 8.1
+   },
+   "dense": {
+    "n": 20,
+    "all_solvable_and_reproducible": true,
+    "mean_attempts": 1.2,
+    "ms_per_layout": 8.9
+   },
+   "clutter": {
+    "n": 20,
+    "all_solvable_and_reproducible": true,
+    "mean_attempts": 1.0,
+    "ms_per_layout": 8.4
+   },
+   "corridor": {
+    "n": 20,
+    "all_solvable_and_reproducible": true,
+    "mean_attempts": 1.85,
+    "ms_per_layout": 13.6
+   },
+   "deadend": {
+    "n": 20,
+    "all_solvable_and_reproducible": true,
+    "mean_attempts": 1.0,
+    "ms_per_layout": 15.0
+   },
+   "moving": {
+    "n": 20,
+    "all_solvable_and_reproducible": true,
+    "mean_attempts": 1.0,
+    "ms_per_layout": 13.2
+   },
+   "slip": {
+    "n": 20,
+    "all_solvable_and_reproducible": true,
+    "mean_attempts": 1.05,
+    "ms_per_layout": 13.7
+   },
+   "low": {
+    "n": 20,
+    "all_solvable_and_reproducible": true,
+    "mean_attempts": 1.0,
+    "ms_per_layout": 11.9
+   }
+  },
+  "control_steps_per_s": 1561
+ },
+ "dwa_tuning": {
+  "grid": {
+   "safety_margin": [
+    0.05,
+    0.1,
+    0.15
+   ],
+   "w_clear": [
+    0.3,
+    0.6
+   ],
+   "w_heading": [
+    0.1,
+    0.3
+   ],
+   "horizon": [
+    1.5,
+    2.5
+   ]
+  },
+  "tune_seeds": [
+   1000,
+   1014
+  ],
+  "episodes": 720,
+  "best_params": {
+   "safety_margin": 0.05,
+   "w_clear": 0.3,
+   "w_heading": 0.3,
+   "horizon": 1.5
+  },
+  "best_success": 0.9,
+  "table": [
+   {
+    "p_safety_margin": 0.05,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.3,
+    "p_horizon": 1.5,
+    "success": 0.9,
+    "collision": 0.0,
+    "timeout": 0.1,
+    "n": 30,
+    "mean_time_success_s": 14.719
+   },
+   {
+    "p_safety_margin": 0.05,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.3,
+    "p_horizon": 1.5,
+    "success": 0.9,
+    "collision": 0.0,
+    "timeout": 0.1,
+    "n": 30,
+    "mean_time_success_s": 15.252
+   },
+   {
+    "p_safety_margin": 0.05,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.1,
+    "p_horizon": 1.5,
+    "success": 0.9,
+    "collision": 0.067,
+    "timeout": 0.033,
+    "n": 30,
+    "mean_time_success_s": 14.448
+   },
+   {
+    "p_safety_margin": 0.05,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.1,
+    "p_horizon": 1.5,
+    "success": 0.867,
+    "collision": 0.1,
+    "timeout": 0.033,
+    "n": 30,
+    "mean_time_success_s": 13.008
+   },
+   {
+    "p_safety_margin": 0.1,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.3,
+    "p_horizon": 1.5,
+    "success": 0.833,
+    "collision": 0.0,
+    "timeout": 0.167,
+    "n": 30,
+    "mean_time_success_s": 16.408
+   },
+   {
+    "p_safety_margin": 0.1,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.1,
+    "p_horizon": 1.5,
+    "success": 0.833,
+    "collision": 0.0,
+    "timeout": 0.167,
+    "n": 30,
+    "mean_time_success_s": 14.796
+   },
+   {
+    "p_safety_margin": 0.1,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.1,
+    "p_horizon": 2.5,
+    "success": 0.833,
+    "collision": 0.0,
+    "timeout": 0.167,
+    "n": 30,
+    "mean_time_success_s": 19.728
+   },
+   {
+    "p_safety_margin": 0.1,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.3,
+    "p_horizon": 1.5,
+    "success": 0.833,
+    "collision": 0.0,
+    "timeout": 0.167,
+    "n": 30,
+    "mean_time_success_s": 14.14
+   },
+   {
+    "p_safety_margin": 0.05,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.1,
+    "p_horizon": 2.5,
+    "success": 0.833,
+    "collision": 0.033,
+    "timeout": 0.133,
+    "n": 30,
+    "mean_time_success_s": 18.24
+   },
+   {
+    "p_safety_margin": 0.05,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.1,
+    "p_horizon": 2.5,
+    "success": 0.8,
+    "collision": 0.0,
+    "timeout": 0.2,
+    "n": 30,
+    "mean_time_success_s": 16.254
+   },
+   {
+    "p_safety_margin": 0.1,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.1,
+    "p_horizon": 1.5,
+    "success": 0.8,
+    "collision": 0.0,
+    "timeout": 0.2,
+    "n": 30,
+    "mean_time_success_s": 16.058
+   },
+   {
+    "p_safety_margin": 0.1,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.1,
+    "p_horizon": 2.5,
+    "success": 0.8,
+    "collision": 0.0,
+    "timeout": 0.2,
+    "n": 30,
+    "mean_time_success_s": 19.433
+   },
+   {
+    "p_safety_margin": 0.1,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.3,
+    "p_horizon": 2.5,
+    "success": 0.8,
+    "collision": 0.0,
+    "timeout": 0.2,
+    "n": 30,
+    "mean_time_success_s": 22.617
+   },
+   {
+    "p_safety_margin": 0.15,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.3,
+    "p_horizon": 1.5,
+    "success": 0.8,
+    "collision": 0.0,
+    "timeout": 0.2,
+    "n": 30,
+    "mean_time_success_s": 19.992
+   },
+   {
+    "p_safety_margin": 0.15,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.3,
+    "p_horizon": 1.5,
+    "success": 0.8,
+    "collision": 0.0,
+    "timeout": 0.2,
+    "n": 30,
+    "mean_time_success_s": 18.562
+   },
+   {
+    "p_safety_margin": 0.05,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.3,
+    "p_horizon": 2.5,
+    "success": 0.767,
+    "collision": 0.0,
+    "timeout": 0.233,
+    "n": 30,
+    "mean_time_success_s": 17.048
+   },
+   {
+    "p_safety_margin": 0.15,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.1,
+    "p_horizon": 1.5,
+    "success": 0.733,
+    "collision": 0.0,
+    "timeout": 0.267,
+    "n": 30,
+    "mean_time_success_s": 14.955
+   },
+   {
+    "p_safety_margin": 0.15,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.3,
+    "p_horizon": 2.5,
+    "success": 0.733,
+    "collision": 0.0,
+    "timeout": 0.267,
+    "n": 30,
+    "mean_time_success_s": 25.409
+   },
+   {
+    "p_safety_margin": 0.05,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.3,
+    "p_horizon": 2.5,
+    "success": 0.733,
+    "collision": 0.033,
+    "timeout": 0.233,
+    "n": 30,
+    "mean_time_success_s": 17.373
+   },
+   {
+    "p_safety_margin": 0.1,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.3,
+    "p_horizon": 2.5,
+    "success": 0.7,
+    "collision": 0.0,
+    "timeout": 0.3,
+    "n": 30,
+    "mean_time_success_s": 18.619
+   },
+   {
+    "p_safety_margin": 0.15,
+    "p_w_clear": 0.3,
+    "p_w_heading": 0.1,
+    "p_horizon": 2.5,
+    "success": 0.7,
+    "collision": 0.0,
+    "timeout": 0.3,
+    "n": 30,
+    "mean_time_success_s": 27.01
+   },
+   {
+    "p_safety_margin": 0.15,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.1,
+    "p_horizon": 1.5,
+    "success": 0.7,
+    "collision": 0.0,
+    "timeout": 0.3,
+    "n": 30,
+    "mean_time_success_s": 14.095
+   },
+   {
+    "p_safety_margin": 0.15,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.1,
+    "p_horizon": 2.5,
+    "success": 0.633,
+    "collision": 0.0,
+    "timeout": 0.367,
+    "n": 30,
+    "mean_time_success_s": 18.153
+   },
+   {
+    "p_safety_margin": 0.15,
+    "p_w_clear": 0.6,
+    "p_w_heading": 0.3,
+    "p_horizon": 2.5,
+    "success": 0.567,
+    "collision": 0.0,
+    "timeout": 0.433,
+    "n": 30,
+    "mean_time_success_s": 18.141
+   }
+  ]
+ },
+ "dwa_eval": {
+  "params": {
+   "safety_margin": 0.05,
+   "w_clear": 0.3,
+   "w_heading": 0.3,
+   "horizon": 1.5
+  },
+  "eval_seeds": [
+   0,
+   49
+  ],
+  "per_family": [
+   {
+    "family": "sparse",
+    "success": 1.0,
+    "collision": 0.0,
+    "timeout": 0.0,
+    "n": 50,
+    "mean_time_success_s": 15.278,
+    "success_ci_lo": 0.929,
+    "success_ci_hi": 1.0
+   },
+   {
+    "family": "dense",
+    "success": 0.76,
+    "collision": 0.12,
+    "timeout": 0.12,
+    "n": 50,
+    "mean_time_success_s": 19.653,
+    "success_ci_lo": 0.626,
+    "success_ci_hi": 0.857
+   },
+   {
+    "family": "clutter",
+    "success": 0.78,
+    "collision": 0.1,
+    "timeout": 0.12,
+    "n": 50,
+    "mean_time_success_s": 20.882,
+    "success_ci_lo": 0.648,
+    "success_ci_hi": 0.872
+   },
+   {
+    "family": "corridor",
+    "success": 0.16,
+    "collision": 0.0,
+    "timeout": 0.84,
+    "n": 50,
+    "mean_time_success_s": 35.3,
+    "success_ci_lo": 0.083,
+    "success_ci_hi": 0.285
+   },
+   {
+    "family": "deadend",
+    "success": 0.3,
+    "collision": 0.04,
+    "timeout": 0.66,
+    "n": 50,
+    "mean_time_success_s": 29.713,
+    "success_ci_lo": 0.191,
+    "success_ci_hi": 0.438
+   },
+   {
+    "family": "moving",
+    "success": 0.46,
+    "collision": 0.54,
+    "timeout": 0.0,
+    "n": 50,
+    "mean_time_success_s": 14.122,
+    "success_ci_lo": 0.33,
+    "success_ci_hi": 0.596
+   },
+   {
+    "family": "slip",
+    "success": 0.3,
+    "collision": 0.68,
+    "timeout": 0.02,
+    "n": 50,
+    "mean_time_success_s": 20.153,
+    "success_ci_lo": 0.191,
+    "success_ci_hi": 0.438
+   },
+   {
+    "family": "low",
+    "success": 0.44,
+    "collision": 0.56,
+    "timeout": 0.0,
+    "n": 50,
+    "mean_time_success_s": 15.459,
+    "success_ci_lo": 0.312,
+    "success_ci_hi": 0.577
+   }
+  ],
+  "mean_wall_s_per_episode": 0.743
+ },
+ "gate_step1": {
+  "rule": "DWA success >= 0.80 on the sparse training family (fixed before the run)",
+  "sparse_success": 1.0,
+  "passed": true
+ }
+}

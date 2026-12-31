@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.so
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+# written by unpack_results.py and paper/scripts/build_run_data.py
+step*/runs/
+step*/retest/
+step*/models/
+step*/*.tmp
+paper/run_data/
+# belong on the release page, not in the repository
+policies_step*.zip
+rerun/

@@ -1,0 +1,7 @@
+Environment,During deployment: difference,90% CI,Within 5 points,After deployment: difference,90% CI ,Within 5 points 
+Clutter,+0.3,"[-0.7, 1.4]",yes,-0.3,"[-2.4, 1.8]",yes
+Corridor,-5.4,"[-10.4, -0.4]",inconclusive,-10.0,"[-17.1, -2.9]",inconclusive
+Dead end,+7.0,"[1.2, 12.8]",inconclusive,+7.0,"[-0.7, 14.7]",inconclusive
+Moving obstacles,-0.5,"[-1.5, 0.5]",yes,+2.0,"[-0.6, 4.6]",inconclusive
+Slippery floor,-1.3,"[-2.8, 0.2]",yes,-1.0,"[-2.9, 0.9]",yes
+Low obstacles,+0.3,"[-0.5, 1.2]",yes,+1.0,"[-0.8, 2.8]",yes

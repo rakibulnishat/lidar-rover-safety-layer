@@ -1,0 +1,4 @@
+Robot,Reached (%): policy,+ layer,+ informed,p,Crashed (%): policy,+ layer ,+ informed ,p 
+commands 0.1 s late,42.8,49.0,61.6,0.023,56.7,41.4,15.2,0.023
+commands 0.2 s late,40.0,33.3,57.2,0.023,59.7,63.4,16.8,0.023
+half acceleration and braking,43.2,40.6,46.0,0.023,55.7,55.1,44.0,0.023

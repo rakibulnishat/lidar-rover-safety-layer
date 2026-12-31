@@ -1,0 +1,31 @@
+<mujoco model="navsim_robot_0">
+  <option timestep="0.005" integrator="implicitfast"/>
+  <visual><global offwidth="1280" offheight="960" fovy="38"/><quality shadowsize="8192" offsamples="8"/>
+<headlight ambient=".42 .42 .42" diffuse=".28 .28 .28" specular="0 0 0"/><map znear="0.01" zfar="60" shadowclip="1.0"/></visual>
+<asset><texture name="sky" type="skybox" builtin="gradient" rgb1="1 1 1" rgb2="1 1 1" width="64" height="384"/></asset><worldbody><light directional="true" castshadow="true" pos="-2 -3 7" dir=".35 .45 -1" diffuse=".55 .55 .55" specular=".1 .1 .1"/>
+    <geom name="floor" type="plane" group="0" size="4.0 4.0 0.1" friction="1 0.005 0.0001" rgba=".85 .85 .8 1"/>
+    <site name="goal" type="cylinder" size="0.3 0.002" pos="9.0 9.0 0.002" rgba=".2 .8 .2 .4"/>
+    <geom name="arena_0" type="box" group="1" size="0.05 3.1 0.2" pos="3.05 0 0.2" rgba=".6 .6 .65 1"/><geom name="arena_1" type="box" group="1" size="0.05 3.1 0.2" pos="-3.05 0 0.2" rgba=".6 .6 .65 1"/><geom name="arena_2" type="box" group="1" size="3.1 0.05 0.2" pos="0 3.05 0.2" rgba=".6 .6 .65 1"/><geom name="arena_3" type="box" group="1" size="3.1 0.05 0.2" pos="0 -3.05 0.2" rgba=".6 .6 .65 1"/>
+    
+    
+    <body name="rover" pos="0.0 0.0 0.06" euler="0 0 0.0">
+      <freejoint name="root"/>
+      <geom name="chassis" type="box" group="2" size="0.15 0.1 0.04" mass="2.0" rgba=".2 .6 .3 1"/>
+      <geom name="caster" type="sphere" group="2" size="0.02" pos="0.12 0 -0.039999999999999994" friction="0 0 0" priority="1" condim="1" mass="0.05"/>
+      <geom name="lidar" type="cylinder" group="2" size="0.035 0.02" pos="0 0 0.06999999999999999" mass="0.15" rgba=".1 .1 .1 1"/>
+      <site name="lidar_site" pos="0 0 0.09"/>
+      <body name="wheel_l" pos="-0.05 0.12 -0.019999999999999997">
+        <joint name="wl" type="hinge" axis="0 1 0" armature="0.01" damping="0.01"/>
+        <geom name="wheel_l" type="cylinder" group="2" size="0.04 0.01" euler="90 0 0" mass="0.2" friction="1.0 0.005 0.0001" priority="1" rgba=".1 .1 .1 1"/>
+      </body>
+      <body name="wheel_r" pos="-0.05 -0.12 -0.019999999999999997">
+        <joint name="wr" type="hinge" axis="0 1 0" armature="0.01" damping="0.01"/>
+        <geom name="wheel_r" type="cylinder" group="2" size="0.04 0.01" euler="90 0 0" mass="0.2" friction="1.0 0.005 0.0001" priority="1" rgba=".1 .1 .1 1"/>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <velocity name="ml" joint="wl" kv="5.0"/>
+    <velocity name="mr" joint="wr" kv="5.0"/>
+  </actuator>
+</mujoco>
