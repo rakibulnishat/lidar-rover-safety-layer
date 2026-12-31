@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 type: software
+license: MIT
+repository-code: "https://github.com/rakibulnishat/lidar-rover-safety-layer"
 title: "Reinforcement learning or a safety layer? A simulation study of a LiDAR robot in environments it was not trained for: code and data"
 authors:
   - given-names: "Md. Rakibul Hasan"

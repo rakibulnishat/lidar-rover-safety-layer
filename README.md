@@ -101,3 +101,7 @@ Names in the raw files: `frozen` no learning; `online` learning; `replay` learni
 ## Policies after learning
 
 The 220 policies saved after learning (148 MB) are not in the repository itself. They belong on its release page as `policies_step4.zip`, `policies_step5.zip` and `policies_step6.zip`. Put them into the top folder and run `python unpack_results.py`. They are needed only for the experiments `final-test` and `without-layer-after`.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
