@@ -2,7 +2,7 @@
 
 Code, trained policies, results and video for the paper **"Reinforcement learning or a safety layer? A simulation study of a LiDAR robot in environments it was not trained for"** by Md. Rakibul Hasan Nishat.
 
-A simulated wheeled robot drives to a goal with a LiDAR and a policy trained by reinforcement learning. In places that it was not trained for, it often crashes. The study compares two remedies on the same layouts: the policy **keeps learning**, or a **safety layer** hands control to a classical planner near obstacles.
+A simulated wheeled robot drives to a goal with a LiDAR and a policy trained by reinforcement learning. In places that it was not trained for, it often crashes. The study compares two remedies on the same layouts: the policy **keeps learning**, or a **safety layer** hands control to a classical planner near obstacles. The layer also has two sensors that the policy lacks, a low range ring and a wheel-slip detector.
 
 ![Example runs: the policy alone and with the safety layer](docs/examples.gif)
 
@@ -30,10 +30,10 @@ Add `--figures` to draw all figures again.
 
 All results come from simulation, with ten independently trained policies.
 
-- **The safety layer brings most of the gain.** It cut crashes in all six unseen environments, for example from 90.2% to 1.9% in corridors, and raised the share of goals reached in five of them.
+- **The safety layer brings most of the gain.** It cut crashes in all six unseen environments, for example from 90.2% to 1.9% in corridors, and raised the share of goals reached in five of them. With the LiDAR alone it cut crashes in three of the six and raised them on the slippery floor (exploratory test).
 - **Learning adds a smaller gain in one place.** On top of the layer it reached 7.0 points more goals in dead ends in the main experiment (not significant) and 9.0 points more in a repeat on new layouts (p = 0.008).
 - **The planner must know the robot.** A command delay of 0.2 s or half the expected braking removes most or all of the layer's benefit. With half the braking, crashes came back to 10.8% (10.0% on the unchanged robot) only when the planner knew the braking and took over earlier. Fewer goals were reached.
-- **The layer does not need an exact position.** With a position estimate that drifts by 10% of the distance driven, 14.3% of runs crashed with the layer and 72.2% without it. Goals reached with the layer fell from 66.3% to 39.1%.
+- **With a wrong position estimate the layer still prevents crashes, but goals are lost.** When the estimate drifted by 2% of the distance driven, 12.7% of runs crashed with the layer and 51.8% without it. A robot that stops where it believes the goal to be then reached it in 31.7% of runs, against 66.3% with the exact position.
 
 ![How runs ended](paper/figures/fig8_outcomes.png)
 
@@ -75,7 +75,7 @@ The first command ends in a crash, the second reaches the goal. Environments are
 | `navsim/` | Simulator: robot, sensors, environments, planner |
 | `step1_*.py` to `step8.py` | The experiments |
 | `step*_analysis.py` | Statistical tests of each step |
-| `step1/` to `step8/` | Results of each step. `runs.zip` and the large CSV files hold single runs, `DESIGN.md` the plan written before the runs, `REPORT.md` a working report |
+| `step1/` to `step8/` | Results of each step. `runs.zip` and the large CSV files hold single runs, `DESIGN.md` the plan written before the runs (steps 5 to 8), `REPORT.md` a working report |
 | `step2/ppo_seed*_2000k.zip` | The ten trained policies |
 | `paper/tables/` | The values of the results tables in the paper |
 | `paper/figures/` | The figures of the paper, numbered as in the paper |
@@ -100,7 +100,7 @@ Names in the raw files: `frozen` no learning; `online` learning; `replay` learni
 
 ## Policies after learning
 
-The 220 policies saved after learning (148 MB) are not in the repository itself. They belong on its release page as `policies_step4.zip`, `policies_step5.zip` and `policies_step6.zip`. Put them into the top folder and run `python unpack_results.py`. They are needed only for the experiments `final-test` and `without-layer-after`.
+The 220 policies saved after learning (148 MB) are not in the repository itself. If they are not on its [release page](https://github.com/rakibulnishat/lidar-rover-safety-layer/releases), the author sends them on request (`policies_step4.zip`, `policies_step5.zip`, `policies_step6.zip`). Put them into the top folder and run `python unpack_results.py`. They are needed only for the experiments `final-test` and `without-layer-after`.
 
 ## Licence
 

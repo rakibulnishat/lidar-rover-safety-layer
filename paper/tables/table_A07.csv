@@ -29,3 +29,9 @@ Planner layer - no layer (repeat on new layouts),Dead end,+38.6,"[28.5, 48.8]",0
 Planner layer - no layer (repeat on new layouts),Moving obstacles,+3.6,"[1.2, 6.0]",0.023,0.89,-4.0,"[-6.3, -1.7]",0.023,-0.95
 Planner layer - no layer (repeat on new layouts),Slippery floor,+2.8,"[0.4, 5.2]",0.031,0.80,-10.2,"[-12.3, -8.1]",0.023,-1.00
 Planner layer - no layer (repeat on new layouts),Low obstacles,+41.5,"[40.1, 43.0]",0.023,1.00,-51.8,"[-53.0, -50.5]",0.023,-1.00
+LiDAR-only layer - no layer (exploratory),Clutter,+8.5,"[5.8, 11.3]",0.023,1.00,-21.8,"[-23.9, -19.7]",0.023,-1.00
+LiDAR-only layer - no layer (exploratory),Corridor,+17.5,"[10.8, 24.1]",0.023,1.00,-82.9,"[-87.1, -78.6]",0.023,-1.00
+LiDAR-only layer - no layer (exploratory),Dead end,+45.5,"[35.4, 55.7]",0.023,1.00,-65.1,"[-77.3, -52.8]",0.023,-1.00
+LiDAR-only layer - no layer (exploratory),Moving obstacles,+1.4,"[-0.6, 3.4]",0.312,0.58,-1.4,"[-3.4, 0.6]",0.312,-0.58
+LiDAR-only layer - no layer (exploratory),Slippery floor,-8.1,"[-11.5, -4.7]",0.023,-1.00,+7.6,"[4.3, 10.9]",0.023,1.00
+LiDAR-only layer - no layer (exploratory),Low obstacles,+2.1,"[0.4, 3.9]",0.125,0.83,-2.4,"[-4.2, -0.6]",0.125,-0.86

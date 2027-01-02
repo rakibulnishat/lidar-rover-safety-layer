@@ -165,11 +165,21 @@ def tables():
     T["table_12"] = (["Environment", "Frozen + layer", "Learning + layer, penalty", "Learning + layer, no penalty"], grid(pen, [FL, WP, NP], CD))
     # Table 13: position error
     e8 = load("18_position_error"); LV = [0, .02, .05, .10]; E = {(p, c): per_policy(e8[(e8.position_error == p) & (e8.condition == c)]) for p in LV for c in (NL, SL)}
-    wrong = (e8.believed_step >= 0) & ((e8.believed_step < e8.steps) | (e8.outcome != "reached")); rows = []
+    wrong = (e8.believed_step >= 0) & ((e8.believed_step < e8.steps) | (e8.outcome != "reached"))      # believed to be there, but was not
+    b8 = e8.copy()
+    for o in OUTCOMES:
+        b8[o] = b8[o].where(~wrong, 0.0)
+    rows = []
     for p in LV:
-        k = (e8.position_error == p) & (e8.condition == SL); x = e8[k]
-        rows.append([f"{p:.0%}" if p else "exact position", three(E[(p, NL)].mean()), three(E[(p, SL)].mean())] + (["--"] * 3 if p == 0 else [f"{(p * x.path_m).median():.2f}", num(100 * wrong[k].mean()), f"{x[wrong[k]].believed_true_dist_m.median():.2f}"]))
-    T["table_13"] = (["Position error", "No layer", "Safety layer", "Error at the end (m)", "False arrival (%)", "Distance at false arrival (m)"], rows)
+        x = e8[(e8.position_error == p) & (e8.condition == SL)]
+        rows.append(["Run ends truly at the goal", f"{p:.0%}" if p else "exact position", three(E[(p, NL)].mean()), three(E[(p, SL)].mean()), f"{(p * x.path_m).median():.2f}" if p else "--"])
+    for p in LV[1:]:
+        cells = []
+        for c in (NL, SL):
+            k = (e8.position_error == p) & (e8.condition == c)
+            cells.append(three(per_policy(b8[k]).mean()) + " / " + num(100 * wrong[k].mean()))
+        rows.append(["Run ends where the robot believes the goal to be", f"{p:.0%}"] + cells + [f"{e8[k & wrong].believed_true_dist_m.median():.2f}"])
+    T["table_13"] = (["Rule", "Position error", "No layer", "Safety layer", "Error at the end, or distance from the goal when stopped off target (m)"], rows)
 
     # Appendix
     L0 = "frozen + LiDAR-only layer"; LR, LS = L0 + " + low ring", L0 + " + slip detector"
@@ -189,7 +199,7 @@ def tables():
                              ("Learning + layer - frozen + layer, after deployment, exploration off", env(*after)), ("Post hoc: frozen + layer - learning without the layer", env(C(late, FL), C(late, "learning")))])
     T["table_A07"] = paired([("LiDAR + low ring - LiDAR only", env(C(first, LR), C(first, L0))), ("LiDAR + slip detector - LiDAR only", env(C(first, LS), C(first, L0))),
                              ("Planner layer - stop-and-turn, narrow", env(C(base, SL), C(base, N3))), ("Planner layer - stop-and-turn, wide", env(C(base, SL), C(base, N6))),
-                             ("Planner layer - no layer (repeat on new layouts)", env(C(base, SL), C(base, NL)))])
+                             ("Planner layer - no layer (repeat on new layouts)", env(C(base, SL), C(base, NL))), ("LiDAR-only layer - no layer (exploratory)", env(C(first, L0), C(first, "frozen")))])
     K = (DL1, DL2, WEAK)
     T["table_A08"] = paired([(t, [(b, Q[(b, x)], Q[(b, y)]) for b in K]) for t, x, y in (("Informed planner - ordinary layer", AR[3], AR[1]), ("Longer distance - ordinary layer", AR[2], AR[1]), ("Informed planner with longer distance - informed planner", AR[4], AR[3]))])
     T["table_A09"] = paired([(t, env(C(pen, x), C(pen, y), CD)) for t, x, y in (("Learning with penalty - frozen, both + layer", WP, FL), ("Learning without penalty - frozen, both + layer", NP, FL), ("Learning + layer: no penalty - penalty", NP, WP))])

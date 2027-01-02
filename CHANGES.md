@@ -9,3 +9,11 @@
 2. **`paper/`** (was `paper1/`): the tables and figures are those of the current paper, numbered as in the paper. `make_tables.py` recomputes all 19 results tables from single runs and compares them with the paper.
 3. **`reproduce.py` and `run_experiment.py` added.** Steps 1 to 5 had no command to start them.
 4. **`requirements.txt`:** the listed version of Pillow could not be installed from the public package index.
+
+# Changes of 2027-01-02
+
+1. **Table 13** now also gives the planned second outcome of step 8: what happens when a run ends where the robot believes the goal to be. It was computed on 2026-12-31 (`step8/outcomes.csv`, columns `b_...`) but the paper showed only the share of false arrivals.
+2. **Table A7** has a new block, the LiDAR-only layer against no layer on 150 layouts. It is exploratory.
+3. **`paper/scripts/replay_takeovers.py`** and its output `step7/takeovers.csv` added: the 313 takeovers of Section 3.9.
+4. **`step8/DESIGN.md`** is kept as it was written. It gives the odometry errors of Borenstein and Feng as 232 to 423 mm, which includes two experiments with altered wheels. The paper uses the other six, 310 to 403 mm.
+5. The plans of steps 3 and 4 are not in the repository. Their reports refer to an approved plan.
